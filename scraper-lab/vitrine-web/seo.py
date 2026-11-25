@@ -36,7 +36,6 @@ ORG_SAME_AS = [
     "https://www.linkedin.com/company/cassi-ai",
     "https://www.greenbook.org/company/Cassi-ai",
     "https://maps.google.com/?cid=8648645688649863367",
-    "https://www.wikidata.org/wiki/Q142090717",
     "https://www.crunchbase.com/organization/cassi-ai",
     "https://x.com/Cassi_ai_",
     "https://cassiaiinsights.substack.com",
