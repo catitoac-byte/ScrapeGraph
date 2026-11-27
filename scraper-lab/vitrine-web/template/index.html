@@ -127,7 +127,7 @@ a{color:inherit}
 section{padding-block:88px 0}
 .sec-head{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:48px;align-items:end;margin-bottom:40px}
 @media (max-width:900px){.sec-head{grid-template-columns:minmax(0,1fr);gap:16px}}
-.sec-head h2{font-size:clamp(30px,3.6vw,46px);line-height:1.02;margin-top:12px}
+.sec-head h2{font-size:clamp(30px,3.6vw,46px);line-height:1.02}
 .sec-head p{color:var(--ink-2);max-width:60ch}
 
 /* o trabalho: arquivo de caso */
@@ -408,7 +408,7 @@ dialog.contato[open]{animation:ct-abre .4s cubic-bezier(.3,1.3,.5,1)}
 
     <section aria-labelledby="t-trabalho">
       <div class="sec-head">
-        <div><span class="label" data-t="t18">O trabalho</span><h2 id="t-trabalho" data-t="t19">Saber como cada loja física está indo. E como está o vizinho de corredor.</h2></div>
+        <div><h2 id="t-trabalho" data-t="t19">Saber como cada loja física está indo. E como está o vizinho de corredor.</h2></div>
         <p data-t="t20">Toda rede faz essa pergunta. A resposta costuma chegar tarde, em arquivos diferentes, e a comparação com a concorrência fica na impressão de quem visitou a loja.</p>
       </div>
       <div class="caso">
@@ -438,7 +438,7 @@ dialog.contato[open]{animation:ct-abre .4s cubic-bezier(.3,1.3,.5,1)}
 
     <section aria-labelledby="t-perguntas">
       <div class="sec-head">
-        <div><span class="label" data-t="t34">O que o painel responde</span><h2 id="t-perguntas" data-t="t35">Perguntas de operação, com a concorrência na mesma tela.</h2></div>
+        <div><h2 id="t-perguntas" data-t="t35">O painel responde cada pergunta de operação com a concorrência no mesmo gráfico.</h2></div>
         <p data-t="t36">Todos os filtros valem para todos os blocos: dia da semana, local, estrelas, tema e período da avaliação. E cada gráfico mostra sempre as marcas comparadas.</p>
       </div>
       <div class="perguntas">
@@ -472,7 +472,7 @@ dialog.contato[open]{animation:ct-abre .4s cubic-bezier(.3,1.3,.5,1)}
 
     <section id="metodo" aria-labelledby="t-metodo">
       <div class="sec-head">
-        <div><span class="label" data-t="t52">Metodologia</span><h2 id="t-metodo" data-t="t53">Seis etapas entre a ficha pública e o número no painel.</h2></div>
+        <div><h2 id="t-metodo" data-t="t53">A coleta é feita sem modelo de linguagem, e a IA só conversa com dado já conferido.</h2></div>
         <p data-t="t54">A coleta roda sem modelo de linguagem, com regras explícitas e verificáveis. A IA entra só no fim, para conversar com os dados que já foram conferidos.</p>
       </div>
       <div class="rota">
@@ -518,7 +518,7 @@ dialog.contato[open]{animation:ct-abre .4s cubic-bezier(.3,1.3,.5,1)}
 
     <section aria-labelledby="t-principios">
       <div class="sec-head">
-        <div><span class="label" data-t="t74">Princípios</span><h2 id="t-principios" data-t="t75">O que o painel nunca faz.</h2></div>
+        <div><h2 id="t-principios" data-t="t75">Nenhum percentual aparece sem a sua base, e nenhum selo de melhor sem diferença real.</h2></div>
         <p data-t="t76">Regras de pesquisa aplicadas a dados públicos. Elas aparecem na tela, junto com o número, para quem lê saber de onde ele veio.</p>
       </div>
       <div class="principios">
@@ -533,7 +533,7 @@ dialog.contato[open]{animation:ct-abre .4s cubic-bezier(.3,1.3,.5,1)}
 
     <section id="verticais" aria-labelledby="t-verticais">
       <div class="sec-head">
-        <div><span class="label" data-t="vl">Verticais</span><h2 id="t-verticais" data-t="vh">Habilitado para qualquer vertical com loja física.</h2></div>
+        <div><h2 id="t-verticais" data-t="vh">Moda e atacarejo já estão em piloto, e o método serve a qualquer loja física.</h2></div>
         <p data-t="vd">Coleta, temas e painel se ajustam ao setor. Moda e atacarejo já rodam como piloto. Para as demais, o projeto começa pela lista de marcas e cidades e pelos temas que importam para aquele cliente.</p>
       </div>
       <div class="verticais">
@@ -559,7 +559,7 @@ dialog.contato[open]{animation:ct-abre .4s cubic-bezier(.3,1.3,.5,1)}
 
     <section aria-labelledby="t-quem">
       <div class="sec-head">
-        <div><span class="label" data-t="t88">Para quem</span><h2 id="t-quem" data-t="t89">Quem decide sobre loja física com dado de fora da própria casa.</h2></div>
+        <div><h2 id="t-quem" data-t="t89">O desenho do painel parte das decisões de cada time, da expansão à escala de equipe.</h2></div>
         <p data-t="t90">A mesma coleta serve a outras redes, outros setores e outras cidades. O desenho do painel parte das decisões de cada time.</p>
       </div>
       <div class="quem">
@@ -616,7 +616,6 @@ var DIC = {
 "t15": "reseñas leídas",
 "t16": "lecturas de afluencia por hora",
 "t17": "temas de queja y elogio",
-"t18": "El trabajo",
 "t19": "Saber cómo le va a cada tienda física. Y cómo le va al vecino de pasillo.",
 "t20": "Toda cadena se hace esa pregunta. La respuesta suele llegar tarde, en archivos distintos, y la comparación con la competencia queda en la impresión de quien visitó la tienda.",
 "t21": "Tema",
@@ -632,8 +631,7 @@ var DIC = {
 "t31": "Un panel leído con método",
 "t32": "Review Pulse lee las fichas públicas de las tiendas, convierte gráficos y textos en números, clasifica lo que escriben los clientes y lo entrega todo en un panel con las marcas lado a lado.",
 "t33": "Primero la lista de decisiones. Después la lista de gráficos. Cada bloque del panel existe porque responde a una pregunta de operación.",
-"t34": "Lo que responde el panel",
-"t35": "Preguntas de operación, con la competencia en la misma pantalla.",
+"t35": "El panel responde cada pregunta de operación con la competencia en el mismo gráfico.",
 "t36": "Todos los filtros aplican a todos los bloques: día de la semana, lugar, estrellas, tema y período de la reseña. Y cada gráfico muestra siempre las marcas comparadas.",
 "t37": "¿Qué día y a qué hora necesito más personal en caja?",
 "t38": "Afluencia <small>7 días × 18 horas</small>",
@@ -650,8 +648,7 @@ var DIC = {
 "t49": "¿Y si quiero preguntar a mi manera?",
 "t50": "Analista con IA <span class=\"beta\">beta</span>",
 "t51": "Una pregunta en texto libre, respondida solo con los números y fragmentos de la selección filtrada. La respuesta compara las marcas y avisa cuando la muestra es pequeña.",
-"t52": "Metodología",
-"t53": "Seis etapas entre la ficha pública y el número en el panel.",
+"t53": "La recolección no usa modelo de lenguaje, y la IA solo conversa con datos ya verificados.",
 "t54": "La recolección funciona sin modelo de lenguaje, con reglas explícitas y verificables. La IA entra solo al final, para conversar con datos ya verificados.",
 "t55": "Descubrimiento",
 "t56": "Búsquedas por marca y ciudad con varias formulaciones, para que ninguna tienda quede fuera.",
@@ -672,8 +669,7 @@ var DIC = {
 "t71": "Los filtros recalculan todo con las marcas lado a lado. El analista con IA recibe solo la selección que está en pantalla.",
 "t72": "un empate no se convierte en ranking · muestra siempre visible",
 "t73": "Sobre la etapa 06. El analista trabaja con <b>recuperación a partir de los propios datos</b>: antes de responder recibe los números y los fragmentos de reseñas que pasan los filtros elegidos, y responde solo con eso. Así la respuesta se puede verificar contra el panel y no depende de lo que un modelo genérico cree saber sobre su cadena.",
-"t74": "Principios",
-"t75": "Lo que el panel nunca hace.",
+"t75": "Ningún porcentaje aparece sin su base, ni un sello de mejor sin diferencia real.",
 "t76": "Reglas de investigación aplicadas a datos públicos. Aparecen en pantalla junto al número, para que quien lee sepa de dónde viene.",
 "t77": "Muestra",
 "t78": "<b>Nunca oculta la base.</b> Cada porcentaje muestra cuántas reseñas o tiendas lo sostienen, y el panel avisa cuando un filtro cambia el total de la fuente por la muestra leída.",
@@ -686,8 +682,7 @@ var DIC = {
 "t85": "<b>Nunca inventa ganadores.</b> El sello de mejor y peor solo aparece cuando hay una diferencia real entre las marcas.",
 "t86": "Fechas",
 "t87": "<b>Nunca presenta una fecha aproximada como exacta.</b> El período viene de la antigüedad que informa la propia reseña, y el panel lo indica.",
-"t88": "Para quién",
-"t89": "Quienes deciden sobre tiendas físicas con datos de fuera de su propia empresa.",
+"t89": "El diseño del panel parte de las decisiones de cada equipo, de la expansión a los turnos.",
 "t90": "La misma recolección sirve para otras cadenas, otros sectores y otras ciudades. El diseño del panel parte de las decisiones de cada equipo.",
 "t91": "Cadenas de retail y franquicias",
 "t92": "Centros comerciales",
@@ -741,8 +736,7 @@ var DIC = {
 "ve15": "filas, cambio de equipo, portabilidad",
 "vsn": "Su vertical",
 "vse": "¿otro sector con tiendas físicas? armamos marcas, ciudades y temas con su equipo",
-"vl": "Verticales",
-"vh": "Preparado para cualquier vertical con tiendas físicas.",
+"vh": "Moda y mayoristas ya están en piloto, y el método sirve para cualquier tienda física.",
 "vd": "La recolección, los temas y el panel se ajustan al sector. Moda y mayoristas ya funcionan como piloto. Para las demás, el proyecto empieza con la lista de marcas y ciudades y con los temas que importan para ese cliente."
 },
 "en": {
@@ -764,7 +758,6 @@ var DIC = {
 "t15": "reviews read",
 "t16": "hourly busyness readings",
 "t17": "complaint and praise topics",
-"t18": "The job",
 "t19": "Know how each physical store is doing. And how the store next door is doing.",
 "t20": "Every chain asks this. The answer tends to arrive late, in scattered files, and the comparison with competitors rests on the impression of whoever visited the store.",
 "t21": "Subject",
@@ -780,8 +773,7 @@ var DIC = {
 "t31": "A dashboard read with method",
 "t32": "Review Pulse reads public store listings, turns charts and text into numbers, classifies what customers write and delivers it all in one dashboard with the brands side by side.",
 "t33": "Decisions first. Charts second. Every block in the dashboard exists because it answers an operational question.",
-"t34": "What the dashboard answers",
-"t35": "Operational questions, with the competition on the same screen.",
+"t35": "The dashboard answers every operational question with competitors on the same chart.",
 "t36": "Every filter applies to every block: weekday, location, stars, topic and review period. And every chart always shows the brands compared.",
 "t37": "On which day and hour do I need more checkout staff?",
 "t38": "Busyness <small>7 days × 18 hours</small>",
@@ -798,8 +790,7 @@ var DIC = {
 "t49": "What if I want to ask in my own words?",
 "t50": "AI analyst <span class=\"beta\">beta</span>",
 "t51": "A free-text question, answered only with the numbers and excerpts in the filtered selection. The answer compares the brands and flags small samples.",
-"t52": "Methodology",
-"t53": "Six steps between the public listing and the number on the dashboard.",
+"t53": "Collection uses no language model, and AI only talks to data that was already checked.",
 "t54": "Collection runs without a language model, on explicit and verifiable rules. AI only comes in at the end, to converse with data that has already been checked.",
 "t55": "Discovery",
 "t56": "Searches by brand and city with several phrasings, so no store is left out.",
@@ -820,8 +811,7 @@ var DIC = {
 "t71": "Filters recompute everything with the brands side by side. The AI analyst receives only the selection on screen.",
 "t72": "ties never become rankings · sample always visible",
 "t73": "About step 06. The analyst works with <b>retrieval from your own data</b>: before answering, it receives the numbers and review excerpts that pass the chosen filters, and answers using only those. So every answer can be checked against the dashboard and never depends on what a generic model thinks it knows about your chain.",
-"t74": "Principles",
-"t75": "What the dashboard never does.",
+"t75": "No percentage appears without its base, and no best badge without a real gap.",
 "t76": "Research rules applied to public data. They appear on screen next to each number, so readers know where it came from.",
 "t77": "Sample",
 "t78": "<b>Never hides the base.</b> Every percentage shows how many reviews or stores back it, and the dashboard warns when a filter swaps the source total for the collected sample.",
@@ -834,8 +824,7 @@ var DIC = {
 "t85": "<b>Never invents a winner.</b> Best and worst badges only appear when there is a real gap between brands.",
 "t86": "Dates",
 "t87": "<b>Never presents an approximate date as exact.</b> The period comes from the age the review itself reports, and the dashboard says so.",
-"t88": "Who it is for",
-"t89": "People who make physical store decisions with data from outside their own company.",
+"t89": "Each dashboard is designed around a team's decisions, from expansion to staff scheduling.",
 "t90": "The same collection works for other chains, other sectors and other cities. The dashboard design starts from each team’s decisions.",
 "t91": "Retail chains and franchises",
 "t92": "Shopping malls",
@@ -889,8 +878,7 @@ var DIC = {
 "ve15": "queues, device swaps, number porting",
 "vsn": "Your vertical",
 "vse": "another sector with physical stores? we set up brands, cities and topics with your team",
-"vl": "Verticals",
-"vh": "Ready for any vertical with physical stores.",
+"vh": "Fashion and wholesale already run as pilots, and the method fits any physical store.",
 "vd": "Collection, topics and dashboard adapt to the sector. Fashion and wholesale already run as pilots. For any other vertical, a project starts from the list of brands and cities and the topics that matter to that client."
 }
 };

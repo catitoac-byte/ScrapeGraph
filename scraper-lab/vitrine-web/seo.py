@@ -79,11 +79,12 @@ META = {
     },
 }
 
-ROTULO_FAQ = {"pt": "Perguntas e respostas", "es": "Preguntas y respuestas", "en": "Questions and answers"}
+# Título da seção de perguntas: a afirmação que as respostas sustentam, sem
+# rótulo acima (decisão de 27/11/2026, igual aos outros sites de produto).
 TITULO_FAQ = {
-    "pt": "O que perguntam antes de abrir o painel.",
-    "es": "Lo que preguntan antes de abrir el panel.",
-    "en": "What people ask before opening the dashboard.",
+    "pt": "Tudo vem de fichas públicas, sem a base do cliente e sem o nome de quem avaliou.",
+    "es": "Todo sale de fichas públicas, sin la base del cliente y sin el nombre de quien reseñó.",
+    "en": "Everything comes from public listings, with no client database and no reviewer names.",
 }
 
 # Resposta direta na primeira frase, abrindo com o produto e a marca: e assim
@@ -503,8 +504,7 @@ def faq_html(idioma: str) -> str:
     return (
         '    <section id="perguntas" aria-labelledby="t-faq">\n'
         '      <div class="sec-head">\n'
-        f'        <div><span class="label">{ROTULO_FAQ[idioma]}</span>'
-        f'<h2 id="t-faq">{TITULO_FAQ[idioma]}</h2></div>\n'
+        f'        <div><h2 id="t-faq">{TITULO_FAQ[idioma]}</h2></div>\n'
         "      </div>\n"
         f'      <div class="faq">{"".join(itens)}</div>\n'
         "    </section>"
@@ -622,7 +622,7 @@ def markdown(idioma: str) -> str:
         corte = md.rindex("\n## ") + 1
         md = md[:corte] + bloco + md[corte:]
     # Perguntas e respostas antes da seção de acesso, as mesmas da página e do FAQPage.
-    faq = f"## {ROTULO_FAQ[idioma]}\n\n" + "".join(f"### {p}\n\n{r}\n\n" for p, r in FAQ[idioma])
+    faq = f"## {TITULO_FAQ[idioma]}\n\n" + "".join(f"### {p}\n\n{r}\n\n" for p, r in FAQ[idioma])
     corte = md.rindex("\n## ") + 1
     return md[:corte] + faq + md[corte:]
 
