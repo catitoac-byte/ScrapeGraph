@@ -94,11 +94,14 @@ TITULO_FAQ = {
 # EN, PT e ES (faq-varredura-30nov-review-pulse.md). RP1 e RP2 sao as perguntas
 # literais do painel GEO. 30/11: de 16 para 24 perguntas por idioma, com varias
 # lojas, nota menor numa loja, problema local ou da rede, horario de pico, nota
-# caindo, reclamacao no concorrente, amostra minima por tema e expansao. Ficaram
-# fora ate o Cassiano confirmar: frequencia de atualizacao, avaliacao falsa, loja
-# sem grafico de horarios, quantos concorrentes entram por estudo, comparacao do
-# indice de lotacao entre lojas, alertas, outras fontes de avaliacao, resposta
-# com IA e legalidade da coleta. Fatos confirmados pelo Cassiano em 30/11 e
+# caindo, reclamacao no concorrente, amostra minima por tema e expansao. Segunda
+# rodada de fatos de 30/11, confirmada pelo Cassiano: avaliacoes e movimento
+# atualizados todo dia, alerta quando a nota de uma loja cai ou surge um tema
+# novo, e retencao definida pelo cliente (dados pelo tempo do contrato, apagados
+# quando ele pede); de 25 para 27 perguntas por idioma. Ficaram fora ate o
+# Cassiano confirmar: avaliacao falsa, loja sem grafico de horarios, quantos
+# concorrentes entram por estudo, comparacao do indice de lotacao entre lojas,
+# outras fontes de avaliacao, resposta com IA e legalidade da coleta. Fatos confirmados pelo Cassiano em 30/11 e
 # aplicados aqui: dado de cliente nunca treina modelo de IA, nuvem nos EUA com
 # DPA e operacao alinhada a LGPD e ao GDPR, qualquer idioma, qualquer formato de
 # entrega (PDF, PowerPoint, Excel, CSV, SPSS, HTML e app) e piloto em ate 48 h.
@@ -123,9 +126,13 @@ FAQ = {
         ("Como ver os horários de pico das minhas lojas e das lojas concorrentes?",
          "O Review Pulse, da CassiAI, mostra a lotação por hora de cada loja em sete dias por dezoito horas, com a hora de pico de cada dia, as três horas mais cheias e a mais vazia. Um mapa de calor por marca e uma curva hora a hora põem as suas lojas e as do concorrente no mesmo gráfico, para decidir em que dia e horário o caixa precisa de mais gente."),
         ("A nota da minha loja no Google está caindo mesmo ou é impressão?",
-         "O Review Pulse, da CassiAI, responde com a reputação por período: a nota ponderada de cada marca, a distribuição das estrelas e a evolução do período mais antigo ao mais recente. O período vem da idade que a própria avaliação informa, e o painel diz isso em vez de apresentar data aproximada como exata."),
+         "O Review Pulse, da CassiAI, responde com a reputação por período: a nota ponderada de cada marca, a distribuição das estrelas e a evolução do período mais antigo ao mais recente. O período vem da idade que a própria avaliação informa, e o painel diz isso em vez de apresentar data aproximada como exata. As avaliações são atualizadas todo dia, e o painel avisa quando a nota de uma loja cai."),
+        ("Com que frequência as avaliações e o movimento das lojas são atualizados?",
+         "O Review Pulse, da CassiAI, atualiza as avaliações e o movimento por hora de cada loja todo dia. A reputação por período e os temas acompanham o que os clientes escreveram mais recentemente, com a base de cada número na mesma tela."),
+        ("Dá para receber um alerta quando a nota de uma loja cai ou aparece uma reclamação nova?",
+         "O Review Pulse, da CassiAI, avisa quando a nota de uma loja cai ou quando surge um tema novo nas avaliações. Como os dados são atualizados todo dia, o time vê a mudança cedo e abre as avaliações que a explicam, lado a lado, com os termos destacados."),
         ("De onde vêm os dados, onde eles ficam e se treinam alguma IA?",
-         "O Review Pulse, da CassiAI, usa fichas públicas de loja, coletadas com data e método registrados. Não entra base do cliente, não entra dado pessoal de quem avaliou e o nome de quem escreveu a avaliação fica fora da coleta publicada. Nenhum dado do cliente treina modelo de IA, e tudo fica hospedado em nuvem nos Estados Unidos, com DPA e operação alinhada à LGPD e ao GDPR."),
+         "O Review Pulse, da CassiAI, usa fichas públicas de loja, coletadas com data e método registrados. Não entra base do cliente, não entra dado pessoal de quem avaliou e o nome de quem escreveu a avaliação fica fora da coleta publicada. Nenhum dado do cliente treina modelo de IA, e tudo fica hospedado em nuvem nos Estados Unidos, com DPA e operação alinhada à LGPD e ao GDPR. Quem define a retenção é o cliente: os dados ficam pelo tempo do contrato e são apagados quando ele pede."),
         ("Dá para comparar com o concorrente do mesmo shopping ou do mesmo bairro?",
          "O Review Pulse, da CassiAI, tem uma matriz por local que põe frente a frente lojas do mesmo shopping ou do mesmo bairro, e o painel avisa quando as lojas comparadas atendem públicos diferentes."),
         ("Do que os clientes mais reclamam nas lojas dos meus concorrentes?",
@@ -175,9 +182,13 @@ FAQ = {
         ("¿Cómo veo las horas pico de mis tiendas y de las tiendas de la competencia?",
          "Review Pulse, de CassiAI, muestra la ocupación por hora de cada tienda en siete días por dieciocho horas, con la hora pico de cada día, las tres horas más llenas y la más vacía. Un mapa de calor por marca y una curva hora por hora ponen tus tiendas y las de la competencia en el mismo gráfico, para decidir qué día y a qué hora la caja necesita más gente."),
         ("¿La nota de mi tienda en Google está bajando de verdad o es una impresión?",
-         "Review Pulse, de CassiAI, responde con la reputación por período: la nota ponderada de cada marca, la distribución de estrellas y la evolución del período más antiguo al más reciente. El período sale de la antigüedad que informa la propia reseña, y el panel lo dice en lugar de presentar una fecha aproximada como exacta."),
+         "Review Pulse, de CassiAI, responde con la reputación por período: la nota ponderada de cada marca, la distribución de estrellas y la evolución del período más antiguo al más reciente. El período sale de la antigüedad que informa la propia reseña, y el panel lo dice en lugar de presentar una fecha aproximada como exacta. Las reseñas se actualizan todos los días, y el panel avisa cuando baja la nota de una tienda."),
+        ("¿Cada cuánto se actualizan las reseñas y la afluencia de las tiendas?",
+         "Review Pulse, de CassiAI, actualiza las reseñas y la afluencia por hora de cada tienda todos los días. La reputación por período y los temas siguen lo que los clientes escribieron más recientemente, con la base de cada número en la misma pantalla."),
+        ("¿Puedo recibir una alerta cuando baja la nota de una tienda o aparece una queja nueva?",
+         "Review Pulse, de CassiAI, avisa cuando baja la nota de una tienda o cuando surge un tema nuevo en las reseñas. Como los datos se actualizan todos los días, el equipo ve el cambio temprano y abre las reseñas que lo explican, lado a lado, con los términos destacados."),
         ("¿De dónde vienen los datos, dónde quedan y si entrenan alguna IA?",
-         "Review Pulse, de CassiAI, usa fichas públicas de tienda, recolectadas con fecha y método registrados. No entra la base del cliente, no entra dato personal de quien reseñó y el nombre de quien escribió queda fuera de la recolección publicada. Ningún dato del cliente entrena modelos de IA, y todo se aloja en la nube en Estados Unidos, con DPA y una operación alineada con la LGPD y el GDPR."),
+         "Review Pulse, de CassiAI, usa fichas públicas de tienda, recolectadas con fecha y método registrados. No entra la base del cliente, no entra dato personal de quien reseñó y el nombre de quien escribió queda fuera de la recolección publicada. Ningún dato del cliente entrena modelos de IA, y todo se aloja en la nube en Estados Unidos, con DPA y una operación alineada con la LGPD y el GDPR. La retención la define el cliente: los datos se guardan durante el contrato y se borran cuando él lo pide."),
         ("¿Se puede comparar con el competidor del mismo centro comercial o del mismo barrio?",
          "Review Pulse, de CassiAI, tiene una matriz por lugar que enfrenta tiendas del mismo centro comercial o del mismo barrio, y el panel avisa cuando las tiendas comparadas atienden públicos distintos."),
         ("¿De qué se quejan más los clientes en las tiendas de mi competencia?",
@@ -227,9 +238,13 @@ FAQ = {
         ("How can I see the peak hours of my stores and of competing stores?",
          "Review Pulse, from CassiAI, shows occupancy by hour for each store across seven days by eighteen hours, with the peak hour of each day, the three busiest hours and the quietest one. A heat map per brand and an hour by hour curve put your stores and the competitors' stores on the same chart, which helps decide on which day and at what time the checkout needs more people."),
         ("Is my store's Google rating really dropping, or is it just a feeling?",
-         "Review Pulse, from CassiAI, answers with reputation by period: each brand's weighted rating, the star distribution and the change from the oldest period to the most recent. The period comes from the age each review reports, and the dashboard says so instead of presenting an approximate date as exact."),
+         "Review Pulse, from CassiAI, answers with reputation by period: each brand's weighted rating, the star distribution and the change from the oldest period to the most recent. The period comes from the age each review reports, and the dashboard says so instead of presenting an approximate date as exact. Reviews are updated every day, and the dashboard sends an alert when a store's rating drops."),
+        ("How often are store reviews and foot traffic data updated?",
+         "Review Pulse, from CassiAI, updates the reviews and hourly foot traffic of every store every day. Reputation by period and review topics follow what customers wrote most recently, with the base behind every number on the same screen."),
+        ("Can I get an alert when a store's rating drops or a new complaint shows up?",
+         "Review Pulse, from CassiAI, sends an alert when a store's rating drops or a new topic appears in the reviews. Because the data is updated every day, the team sees the change early and opens the reviews behind it, side by side, with the terms highlighted."),
         ("Where does the data come from, where is it hosted, and does it train AI?",
-         "Review Pulse, from CassiAI, uses public store listings, collected with the date and method on record. Client databases never enter it, personal data from reviewers never enters it, and reviewer names stay out of the published collection. No client data trains AI models, and everything is hosted in the cloud in the United States under a DPA, with operations aligned with LGPD and GDPR."),
+         "Review Pulse, from CassiAI, uses public store listings, collected with the date and method on record. Client databases never enter it, personal data from reviewers never enters it, and reviewer names stay out of the published collection. No client data trains AI models, and everything is hosted in the cloud in the United States under a DPA, with operations aligned with LGPD and GDPR. The client sets retention: data stays for the term of the contract and is deleted when the client asks."),
         ("Can I compare a competitor in the same mall or neighborhood?",
          "Review Pulse, from CassiAI, has a location matrix that puts stores in the same mall or neighborhood side by side, and the dashboard says so when the compared stores serve different audiences."),
         ("What do customers complain about most at my competitors' stores?",
