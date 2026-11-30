@@ -8,6 +8,10 @@
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
 <link rel="canonical" href="{{SEO_CANONICO}}">
 <link rel="alternate" type="text/markdown" href="{{SEO_MARKDOWN}}">
+<meta name="agent:instructions" content="Use the search API at /.well-known/search instead of crawling pages one by one. It returns the most relevant passages of this site in Markdown, each with its source URL. Send GET /.well-known/search?q=your+question.">
+<meta name="agent:endpoint" content="https://reviewpulse.cassiai.com/.well-known/search?q={query}">
+<meta name="agent:method" content="GET">
+<meta name="agent:documentation" content="https://reviewpulse.cassiai.com/llms.txt">
 <link rel="alternate" hreflang="pt-BR" href="https://reviewpulse.cassiai.com/pt/">
 <link rel="alternate" hreflang="es" href="https://reviewpulse.cassiai.com/es/">
 <link rel="alternate" hreflang="en" href="https://reviewpulse.cassiai.com/">

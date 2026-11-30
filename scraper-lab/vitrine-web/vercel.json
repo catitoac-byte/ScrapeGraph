@@ -112,5 +112,15 @@
       "destination": "/index.md",
       "permanent": true
     }
+  ],
+  "rewrites": [
+    {
+      "source": "/.well-known/search",
+      "destination": "https://www.cassiai.com/.well-known/search?site=reviewpulse.cassiai.com"
+    },
+    {
+      "source": "/.well-known/search/",
+      "destination": "https://www.cassiai.com/.well-known/search?site=reviewpulse.cassiai.com"
+    }
   ]
 }
