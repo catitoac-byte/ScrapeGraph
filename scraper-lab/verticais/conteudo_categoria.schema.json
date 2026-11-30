@@ -1,0 +1,67 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "conteudo_categoria: uma categoria da CassiAI e as páginas lidas",
+  "type": "object",
+  "required": ["meta", "paginas", "faq_cassiai"],
+  "additionalProperties": false,
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": ["categoria", "nome", "categoria_pt", "data_captura", "paginas_planejadas", "paginas_lidas", "motor", "bloqueados"],
+      "additionalProperties": false,
+      "properties": {
+        "categoria": {"type": "string", "minLength": 2},
+        "nome": {"type": "string"},
+        "categoria_pt": {"type": "string"},
+        "data_captura": {"type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$"},
+        "paginas_planejadas": {"type": "integer", "minimum": 0},
+        "paginas_lidas": {"type": "integer", "minimum": 0},
+        "motor": {"type": "string"},
+        "bloqueados": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "faq_cassiai": {
+      "type": "object",
+      "required": ["fonte", "perguntas"],
+      "additionalProperties": false,
+      "properties": {
+        "fonte": {"type": "string"},
+        "perguntas": {"type": "array", "items": {"type": "string"}}
+      }
+    },
+    "paginas": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["url", "fornecedor", "tipo_pagina", "origem", "estado", "termo_categoria", "metodologias",
+                     "tipos_de_projeto", "verticais", "atributos_prometidos", "atributos_categoria",
+                     "perguntas_respondidas", "provas", "formato", "trecho_definidor"],
+        "additionalProperties": false,
+        "properties": {
+          "url": {"type": "string", "pattern": "^https?://"},
+          "fornecedor": {"type": "string", "minLength": 1},
+          "tipo_pagina": {"enum": ["produto", "comparativo/listicle", "review G2/Capterra", "documentação", "blog", "caso", "vídeo", "acadêmico"]},
+          "origem": {"enum": ["painel_lider", "painel_fonte", "painel_url_exata", "busca"]},
+          "estado": {"enum": ["ok", "not accessible", "erro"]},
+          "motivo": {"type": "string"},
+          "titulo": {"type": "string"},
+          "termo_categoria": {"type": "string"},
+          "metodologias": {"type": "array", "items": {"type": "string"}},
+          "tipos_de_projeto": {"type": "array", "items": {"type": "string"}},
+          "verticais": {"type": "array", "items": {"type": "string"}},
+          "atributos_prometidos": {"type": "array", "items": {"type": "string", "maxLength": 220}},
+          "atributos_categoria": {"type": "array", "items": {"type": "string"}},
+          "perguntas_respondidas": {"type": "array", "items": {"type": "string"}},
+          "provas": {"type": "array", "items": {"type": "string", "maxLength": 260}},
+          "formato": {"type": "array", "items": {"enum": ["FAQ", "tabela comparativa", "lista ranqueada", "vídeo", "calculadora", "template", "estudo de caso", "demonstração", "avaliações"]}},
+          "trecho_definidor": {
+            "type": "object",
+            "required": ["valor", "url"],
+            "additionalProperties": false,
+            "properties": {"valor": {"type": "string"}, "url": {"type": "string"}}
+          }
+        }
+      }
+    }
+  }
+}

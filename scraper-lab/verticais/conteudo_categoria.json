@@ -1,0 +1,3420 @@
+{
+  "id": "conteudo_categoria",
+  "titulo": "Conteúdo das páginas que os assistentes de IA citam no lugar da CassiAI, por categoria",
+  "objetivo": "Ler as páginas dos fornecedores mais citados e dos comparativos de terceiros em cada uma das 14 categorias do painel GEO, extrair termo de categoria, metodologias, tipos de projeto, verticais, atributos, perguntas de FAQ, provas e formatos, e consolidar a base para FAQs, artigos, posts e vídeos da CassiAI.",
+  "saida": "conteudo_categoria",
+  "schema": "verticais/conteudo_categoria.schema.json",
+  "teto_paginas": 120,
+  "pausa_por_dominio_s": 1.2,
+  "copia_consolidado": "~/Antigravity Projects/01-CassiAI/portfolio-content-output/geo/painel/conteudo-por-categoria-2026-11.md",
+  "painel": {
+    "perguntas": "~/Antigravity Projects/01-CassiAI/portfolio-content-output/geo/painel/perguntas.json",
+    "brutos_base": "~/Antigravity Projects/01-CassiAI/portfolio-content-output/geo/painel/brutos/2026-11-25",
+    "brutos_urls": "~/Antigravity Projects/01-CassiAI/portfolio-content-output/geo/painel/brutos/2026-11-30",
+    "assistentes_urls": [
+      "chatgpt",
+      "claude",
+      "perplexity"
+    ],
+    "campo_urls": "urls_concorrentes"
+  },
+  "faqs_cassiai": {
+    "raiz": "~/Antigravity Projects/01-CassiAI/cassiai-product-sites/produtos",
+    "idioma": "en"
+  },
+  "clientes_nunca_citar": "~/Antigravity Projects/01-CassiAI/portfolio-content-output/content-direction/clientes-nunca-citar.json",
+  "bloqueios_conhecidos": {
+    "g2.com": "HTTP 403 a acesso direto",
+    "capterra.com": "HTTP 403 a acesso direto",
+    "trustradius.com": "HTTP 403 a acesso direto",
+    "gartner.com": "HTTP 403 em Gartner Reviews",
+    "reddit.com": "HTTP 403 a acesso direto",
+    "linkedin.com/in/": "HTTP 999 em perfil pessoal"
+  },
+  "verticais_lexico": {
+    "varejo": [
+      "retail",
+      "retailer",
+      "retailers",
+      "grocery",
+      "supermarket",
+      "store chain",
+      "brick-and-mortar",
+      "in-store",
+      "shopper"
+    ],
+    "bens de consumo": [
+      "cpg",
+      "fmcg",
+      "consumer goods",
+      "consumer packaged goods",
+      "packaged goods",
+      "personal care",
+      "household"
+    ],
+    "alimentos e bebidas": [
+      "food and beverage",
+      "food & beverage",
+      "beverage",
+      "restaurant",
+      "qsr"
+    ],
+    "saúde e farma": [
+      "healthcare",
+      "health care",
+      "pharma",
+      "pharmaceutical",
+      "patient",
+      "patients",
+      "life sciences",
+      "medical"
+    ],
+    "finanças e seguros": [
+      "financial services",
+      "banking",
+      "bank branch",
+      "banks",
+      "insurance",
+      "fintech",
+      "wealth management"
+    ],
+    "eventos e associações": [
+      "event organizer",
+      "event organizers",
+      "conference",
+      "conferences",
+      "trade show",
+      "trade shows",
+      "exhibitors",
+      "associations"
+    ],
+    "tecnologia e SaaS": [
+      "saas",
+      "software companies",
+      "tech companies",
+      "b2b software",
+      "technology companies"
+    ],
+    "mídia e publicidade": [
+      "media companies",
+      "media and entertainment",
+      "advertising agencies",
+      "advertisers",
+      "publishers",
+      "broadcasters"
+    ],
+    "automotivo": [
+      "automotive",
+      "car dealers",
+      "dealership"
+    ],
+    "educação e academia": [
+      "education",
+      "universities",
+      "higher education",
+      "academic researchers",
+      "academia",
+      "students"
+    ],
+    "telecom": [
+      "telecom",
+      "telecommunications",
+      "mobile operator"
+    ],
+    "setor público": [
+      "government",
+      "public sector",
+      "nonprofit",
+      "non-profit",
+      "ngo"
+    ],
+    "agências de pesquisa": [
+      "research agency",
+      "research agencies",
+      "market research agencies",
+      "agencies",
+      "research firms",
+      "insights teams",
+      "consultancies"
+    ],
+    "hotelaria e viagem": [
+      "hospitality",
+      "hotel",
+      "hotels",
+      "travel",
+      "tourism"
+    ],
+    "jurídico e setores regulados": [
+      "law firm",
+      "law firms",
+      "legal teams",
+      "regulated industries"
+    ]
+  },
+  "metodologias_globais": {
+    "pesquisa qualitativa": [
+      "qualitative research",
+      "qualitative"
+    ],
+    "pesquisa quantitativa": [
+      "quantitative research",
+      "quantitative"
+    ],
+    "survey online": [
+      "online survey",
+      "online surveys",
+      "questionnaire",
+      "questionnaires"
+    ],
+    "pesquisa de UX": [
+      "ux research",
+      "user research",
+      "usability"
+    ],
+    "voz do cliente": [
+      "voice of the customer",
+      "customer feedback"
+    ]
+  },
+  "padroes_atributo": "\\b(automat|ai[- ]powered|ai\\b|analy[sz]|generat|integrat|export|track|real[- ]time|dashboard|report|match|test|transcri|translat|tag|code|coding|theme|insight|search|summar|simulat|benchmark|monitor|alert|detect|measure|recruit|remind|collaborat|share|secure|anonymi|redact|log|visuali|filter|weight|signific|crosstab|segment|personas?|twin|heatmap|eye[- ]tracking|shelf|camera|privacy)",
+  "categorias": {
+    "qualilab": {
+      "nome": "QualiLab",
+      "faq": {
+        "tipo": "faq_py",
+        "pasta": "qualilab"
+      },
+      "categoria_pt": "análise de dados qualitativos com IA (grupos focais e entrevistas em profundidade)",
+      "palavras_do_cliente": [
+        "qualitative data analysis",
+        "focus group analysis",
+        "interview analysis",
+        "thematic analysis",
+        "coding transcripts",
+        "verbatims",
+        "QDA software",
+        "research repository"
+      ],
+      "termos_categoria": [
+        "qualitative data analysis",
+        "qualitative analysis",
+        "focus group analysis",
+        "thematic analysis",
+        "interview analysis",
+        "QDA",
+        "research repository",
+        "customer insights",
+        "AI-native"
+      ],
+      "metodologias": {
+        "grupo focal": [
+          "focus group",
+          "focus groups"
+        ],
+        "entrevista em profundidade": [
+          "in-depth interview",
+          "in-depth interviews",
+          "idi",
+          "idis",
+          "user interviews",
+          "interviews"
+        ],
+        "análise temática": [
+          "thematic analysis",
+          "themes",
+          "theme"
+        ],
+        "codificação qualitativa": [
+          "coding",
+          "codebook",
+          "codes",
+          "tagging",
+          "tags"
+        ],
+        "análise de sentimento": [
+          "sentiment"
+        ],
+        "teoria fundamentada": [
+          "grounded theory"
+        ],
+        "métodos mistos": [
+          "mixed methods",
+          "mixed-methods"
+        ]
+      },
+      "tipos_de_projeto": {
+        "relatório com verbatins": [
+          "verbatim",
+          "verbatims",
+          "quotes",
+          "highlight reel",
+          "highlights"
+        ],
+        "repositório de pesquisa": [
+          "repository",
+          "research repository"
+        ],
+        "transcrição e tradução": [
+          "transcription",
+          "transcribe",
+          "translation"
+        ],
+        "pesquisa acadêmica": [
+          "dissertation",
+          "thesis",
+          "academic research"
+        ],
+        "pesquisa de UX e produto": [
+          "product teams",
+          "ux research",
+          "usability"
+        ]
+      },
+      "atributos_lexico": {
+        "transcrição automática": [
+          "transcri"
+        ],
+        "codificação ou tags com IA": [
+          "auto-cod",
+          "automatic coding",
+          "ai coding",
+          "auto-tag",
+          "tagging",
+          "codes"
+        ],
+        "temas e resumos automáticos": [
+          "summar",
+          "themes",
+          "theme"
+        ],
+        "citação rastreável até a fonte": [
+          "quote",
+          "verbatim",
+          "source",
+          "traceab",
+          "citation"
+        ],
+        "busca ou chat sobre os dados": [
+          "ask",
+          "chat",
+          "search",
+          "query"
+        ],
+        "multilíngue": [
+          "languages",
+          "multilingual",
+          "translat"
+        ],
+        "colaboração em equipe": [
+          "collaborat",
+          "team",
+          "share"
+        ],
+        "segurança e conformidade": [
+          "gdpr",
+          "soc 2",
+          "iso 27001",
+          "secure",
+          "encryption",
+          "hipaa"
+        ],
+        "integrações e importação": [
+          "integrat",
+          "import",
+          "zoom",
+          "teams"
+        ]
+      },
+      "paginas": [
+        {
+          "url": "https://dovetail.com/ux/ai-for-qualitative-data-analysis/",
+          "fornecedor": "Dovetail",
+          "tipo_pagina": "blog",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://atlasti.com/",
+          "fornecedor": "ATLAS.ti",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.maxqda.com/",
+          "fornecedor": "MAXQDA",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://condens.io/",
+          "fornecedor": "Condens",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.coloop.ai/",
+          "fornecedor": "CoLoop",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.looppanel.com/blog/focus-group-analysis-software",
+          "fornecedor": "Looppanel",
+          "tipo_pagina": "comparativo/listicle",
+          "origem": "busca"
+        },
+        {
+          "url": "https://lumivero.com/resources/blog/best-qualitative-data-analysis-software/",
+          "fornecedor": "Lumivero (NVivo)",
+          "tipo_pagina": "comparativo/listicle",
+          "origem": "busca"
+        },
+        {
+          "url": "https://greatquestion.co/blog/qualitative-data-analysis-software",
+          "fornecedor": "Great Question",
+          "tipo_pagina": "comparativo/listicle",
+          "origem": "busca"
+        },
+        {
+          "url": "https://www.entropik.io/resources/blog-articles/best-ai-tools-for-thematic-analysis",
+          "fornecedor": "Entropik",
+          "tipo_pagina": "comparativo/listicle",
+          "origem": "busca"
+        }
+      ]
+    },
+    "dashlab": {
+      "nome": "Dash Lab",
+      "faq": {
+        "tipo": "faq_py",
+        "pasta": "dash_lab"
+      },
+      "categoria_pt": "dashboards de pesquisa de mercado com tabulação cruzada e teste de significância",
+      "palavras_do_cliente": [
+        "market research dashboard",
+        "crosstabs",
+        "significance testing",
+        "brand tracking dashboard",
+        "survey reporting",
+        "data tables",
+        "weighting"
+      ],
+      "termos_categoria": [
+        "market research dashboard",
+        "survey dashboard",
+        "crosstab",
+        "crosstabs",
+        "cross-tabulation",
+        "survey analysis",
+        "data visualization",
+        "reporting software",
+        "brand tracking",
+        "tracker"
+      ],
+      "metodologias": {
+        "tabulação cruzada": [
+          "crosstab",
+          "crosstabs",
+          "cross-tab",
+          "cross-tabulation",
+          "banner tables",
+          "tables"
+        ],
+        "teste de significância": [
+          "significance",
+          "stat testing",
+          "statistical testing",
+          "t-test",
+          "chi-square"
+        ],
+        "ponderação": [
+          "weighting",
+          "weights",
+          "weighted"
+        ],
+        "rastreamento de marca": [
+          "brand tracking",
+          "tracker",
+          "tracking study",
+          "trackers"
+        ],
+        "segmentação": [
+          "segmentation",
+          "segments"
+        ],
+        "análise de texto aberto": [
+          "text analysis",
+          "open-ended",
+          "verbatims",
+          "coding"
+        ],
+        "análise de driver e regressão": [
+          "driver analysis",
+          "regression",
+          "maxdiff",
+          "conjoint"
+        ]
+      },
+      "tipos_de_projeto": {
+        "dashboard interativo para cliente": [
+          "interactive dashboard",
+          "dashboards",
+          "client portal",
+          "share dashboards"
+        ],
+        "relatório em PowerPoint automatizado": [
+          "powerpoint",
+          "ppt",
+          "slides",
+          "automated reporting"
+        ],
+        "tracker contínuo": [
+          "tracker",
+          "wave",
+          "waves",
+          "continuous"
+        ],
+        "análise ad hoc": [
+          "ad hoc",
+          "ad-hoc"
+        ]
+      },
+      "atributos_lexico": {
+        "teste de significância automático": [
+          "signific",
+          "stat test"
+        ],
+        "tabulação cruzada": [
+          "crosstab",
+          "cross-tab",
+          "tabulat"
+        ],
+        "atualização automática de dados": [
+          "update",
+          "refresh",
+          "automat",
+          "live data"
+        ],
+        "exportação para PowerPoint ou Excel": [
+          "powerpoint",
+          "excel",
+          "export"
+        ],
+        "ponderação e filtros": [
+          "weight",
+          "filter"
+        ],
+        "IA para análise ou texto aberto": [
+          "ai",
+          "text analysis",
+          "open-ended"
+        ],
+        "compartilhamento com cliente": [
+          "share",
+          "client",
+          "portal",
+          "white-label",
+          "white label"
+        ],
+        "integração com plataformas de survey": [
+          "qualtrics",
+          "decipher",
+          "spss",
+          "integrat",
+          "import"
+        ]
+      },
+      "paginas": [
+        {
+          "url": "https://www.displayr.com/",
+          "fornecedor": "Displayr",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.qresearchsoftware.com/crosstab-software",
+          "fornecedor": "Q Research Software",
+          "tipo_pagina": "comparativo/listicle",
+          "origem": "busca"
+        },
+        {
+          "url": "https://www.forsta.com/",
+          "fornecedor": "Forsta",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.marketsight.com/",
+          "fornecedor": "MarketSight",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.mtab.com/",
+          "fornecedor": "mTab",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://crunch.io/",
+          "fornecedor": "Crunch.io",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.greenbook.org/market-research-firms/crosstabulation",
+          "fornecedor": "GreenBook",
+          "tipo_pagina": "comparativo/listicle",
+          "origem": "painel_fonte"
+        },
+        {
+          "url": "https://blog.flexmr.net/7-best-market-research-dashboards",
+          "fornecedor": "FlexMR",
+          "tipo_pagina": "comparativo/listicle",
+          "origem": "busca"
+        },
+        {
+          "url": "https://www.voxco.com/analytics/",
+          "fornecedor": "Voxco",
+          "tipo_pagina": "produto",
+          "origem": "busca"
+        }
+      ]
+    },
+    "videolab": {
+      "nome": "Video Lab",
+      "faq": {
+        "tipo": "faq_py",
+        "pasta": "video_lab"
+      },
+      "categoria_pt": "análise de vídeo etnográfico e de diários em vídeo com IA",
+      "palavras_do_cliente": [
+        "video ethnography",
+        "mobile ethnography",
+        "in-home usage test",
+        "video diaries",
+        "video analysis",
+        "behavioral KPIs",
+        "AI video analysis"
+      ],
+      "termos_categoria": [
+        "mobile ethnography",
+        "video ethnography",
+        "video research",
+        "video analysis",
+        "AI video analysis",
+        "video diary",
+        "video surveys",
+        "qualitative video",
+        "AI-moderated"
+      ],
+      "metodologias": {
+        "etnografia móvel": [
+          "mobile ethnography",
+          "ethnography",
+          "ethnographic"
+        ],
+        "teste de uso em casa": [
+          "in-home usage",
+          "ihut",
+          "in-home",
+          "product use",
+          "usage test"
+        ],
+        "diário em vídeo": [
+          "video diary",
+          "video diaries",
+          "diary"
+        ],
+        "entrevista moderada por IA": [
+          "ai-moderated",
+          "ai moderated",
+          "ai interviewer"
+        ],
+        "análise de comportamento": [
+          "behavior",
+          "behaviour",
+          "behavioral",
+          "behavioural",
+          "observation"
+        ]
+      },
+      "tipos_de_projeto": {
+        "rotina de consumo em casa": [
+          "at home",
+          "in-home",
+          "household",
+          "kitchen",
+          "routine"
+        ],
+        "teste de produto": [
+          "product test",
+          "product testing",
+          "product use",
+          "usage"
+        ],
+        "jornada de compra": [
+          "shopping",
+          "shopper",
+          "path to purchase",
+          "store"
+        ],
+        "vídeo de destaques para o cliente": [
+          "highlight reel",
+          "showreel",
+          "clips",
+          "reels"
+        ]
+      },
+      "atributos_lexico": {
+        "transcrição e tradução de vídeo": [
+          "transcri",
+          "translat"
+        ],
+        "análise do que aparece na tela": [
+          "visual",
+          "on screen",
+          "on-screen",
+          "computer vision",
+          "multimodal",
+          "objects"
+        ],
+        "temas, sentimento e resumos": [
+          "sentiment",
+          "theme",
+          "summar"
+        ],
+        "clipes e reels automáticos": [
+          "clip",
+          "reel",
+          "highlight"
+        ],
+        "evidência com timestamp": [
+          "timestamp",
+          "time-stamped",
+          "time stamp"
+        ],
+        "app móvel para o participante": [
+          "app",
+          "mobile",
+          "smartphone"
+        ],
+        "escala e velocidade": [
+          "scale",
+          "faster",
+          "hours",
+          "minutes"
+        ]
+      },
+      "paginas": [
+        {
+          "url": "https://indeemo.com/video-survey-tool",
+          "fornecedor": "Indeemo",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://indeemo.com/resources/blog/focus-group-video-analysis",
+          "fornecedor": "Indeemo",
+          "tipo_pagina": "blog",
+          "origem": "busca"
+        },
+        {
+          "url": "https://www.conveo.ai/",
+          "fornecedor": "Conveo",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.greenbook.org/insights/the-prompt-ai/scaling-human-insights-with-ai-ethnographies-dishwashing-tales",
+          "fornecedor": "GreenBook (Conveo)",
+          "tipo_pagina": "caso",
+          "origem": "painel_fonte"
+        },
+        {
+          "url": "https://www.ipsos.com/en/seeing-the-unseen",
+          "fornecedor": "Ipsos",
+          "tipo_pagina": "blog",
+          "origem": "painel_fonte"
+        },
+        {
+          "url": "https://www.qualzy.com/",
+          "fornecedor": "Qualzy",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://reduct.video/",
+          "fornecedor": "Reduct",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.twelvelabs.io/",
+          "fornecedor": "TwelveLabs",
+          "tipo_pagina": "produto",
+          "origem": "painel_fonte"
+        }
+      ]
+    },
+    "diarylab": {
+      "nome": "Diary Lab",
+      "faq": {
+        "tipo": "faq_py",
+        "pasta": "diary_lab"
+      },
+      "categoria_pt": "estudo de diário móvel (mobile diary study), inclusive pelo WhatsApp",
+      "palavras_do_cliente": [
+        "mobile diary study",
+        "diary study tool",
+        "WhatsApp diary",
+        "longitudinal study",
+        "in-the-moment feedback",
+        "reminders",
+        "follow-up questions"
+      ],
+      "termos_categoria": [
+        "diary study",
+        "diary studies",
+        "mobile diary",
+        "mobile ethnography",
+        "WhatsApp",
+        "longitudinal",
+        "in-the-moment",
+        "conversational research",
+        "qualitative research platform"
+      ],
+      "metodologias": {
+        "estudo de diário": [
+          "diary study",
+          "diary studies",
+          "diary"
+        ],
+        "etnografia móvel": [
+          "mobile ethnography",
+          "ethnography"
+        ],
+        "estudo longitudinal": [
+          "longitudinal",
+          "multi-day",
+          "over time"
+        ],
+        "pesquisa conversacional": [
+          "conversational",
+          "chat-based",
+          "chatbot",
+          "whatsapp"
+        ],
+        "comunidade online": [
+          "online community",
+          "communities",
+          "community"
+        ]
+      },
+      "tipos_de_projeto": {
+        "rotina e hábito de consumo": [
+          "routine",
+          "habits",
+          "daily life",
+          "everyday"
+        ],
+        "jornada do cliente": [
+          "customer journey",
+          "journey"
+        ],
+        "teste de produto em casa": [
+          "product test",
+          "in-home",
+          "unboxing"
+        ],
+        "pesquisa em saúde": [
+          "patient",
+          "health",
+          "stress"
+        ]
+      },
+      "atributos_lexico": {
+        "entrada pelo WhatsApp ou mensageiro": [
+          "whatsapp",
+          "messag",
+          "sms",
+          "telegram"
+        ],
+        "lembretes automáticos": [
+          "remind",
+          "nudge",
+          "notification"
+        ],
+        "perguntas de sondagem automáticas": [
+          "follow-up",
+          "follow up",
+          "probe",
+          "probing"
+        ],
+        "vídeo, foto e áudio": [
+          "video",
+          "photo",
+          "audio",
+          "voice"
+        ],
+        "sem baixar aplicativo": [
+          "no app",
+          "no download",
+          "without downloading",
+          "app-free"
+        ],
+        "análise com IA": [
+          "ai",
+          "analys",
+          "summar",
+          "theme"
+        ],
+        "recrutamento de participantes": [
+          "recruit",
+          "panel",
+          "participants"
+        ],
+        "incentivos e engajamento": [
+          "incentive",
+          "engag",
+          "gamif"
+        ]
+      },
+      "paginas": [
+        {
+          "url": "https://indeemo.com/",
+          "fornecedor": "Indeemo",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.askyazi.com/",
+          "fornecedor": "Yazi",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://dscout.com/",
+          "fornecedor": "dscout",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://recollective.com/",
+          "fornecedor": "Recollective",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.whycatcher.com/",
+          "fornecedor": "Whycatcher",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://looppanel.com/blog/diary-study-tools",
+          "fornecedor": "Looppanel",
+          "tipo_pagina": "comparativo/listicle",
+          "origem": "busca"
+        },
+        {
+          "url": "https://www.askable.com/blog/leveraging-whatsapp-for-insightful-diary-studies",
+          "fornecedor": "Askable",
+          "tipo_pagina": "blog",
+          "origem": "painel_fonte"
+        },
+        {
+          "url": "https://www.house-of-communication.com/de/en/newsroom/2019/12/diary-studies-with-whatsapp.html",
+          "fornecedor": "House of Communication",
+          "tipo_pagina": "blog",
+          "origem": "painel_fonte"
+        },
+        {
+          "url": "https://formative.jmir.org/2026/1/e84032",
+          "fornecedor": "JMIR Formative Research",
+          "tipo_pagina": "acadêmico",
+          "origem": "busca"
+        }
+      ]
+    },
+    "communitylab": {
+      "nome": "Community Lab",
+      "faq": {
+        "tipo": "faq_py",
+        "pasta": "community_lab"
+      },
+      "categoria_pt": "aplicativo de networking e matchmaking para eventos e congressos",
+      "palavras_do_cliente": [
+        "event networking app",
+        "attendee matchmaking",
+        "conference app",
+        "meeting scheduling",
+        "lead retrieval",
+        "CRM integration",
+        "B2B matchmaking"
+      ],
+      "termos_categoria": [
+        "event networking",
+        "matchmaking",
+        "event app",
+        "conference app",
+        "networking app",
+        "AI matchmaking",
+        "B2B matchmaking",
+        "event platform",
+        "attendee engagement"
+      ],
+      "metodologias": {
+        "matchmaking por IA": [
+          "ai matchmaking",
+          "ai-powered matchmaking",
+          "matchmaking",
+          "recommendations"
+        ],
+        "agenda de reuniões 1:1": [
+          "meeting scheduling",
+          "1:1 meetings",
+          "one-to-one",
+          "meetings"
+        ],
+        "speed networking": [
+          "speed networking"
+        ],
+        "captura de leads": [
+          "lead retrieval",
+          "lead capture",
+          "leads",
+          "badge scanning"
+        ],
+        "engajamento de participantes": [
+          "engagement",
+          "gamification",
+          "polls",
+          "q&a"
+        ]
+      },
+      "tipos_de_projeto": {
+        "congresso e conferência": [
+          "conference",
+          "conferences",
+          "congress",
+          "summit"
+        ],
+        "feira de negócios": [
+          "trade show",
+          "trade shows",
+          "expo",
+          "exhibition",
+          "exhibitors"
+        ],
+        "evento corporativo": [
+          "corporate event",
+          "internal event",
+          "company event"
+        ],
+        "evento híbrido e virtual": [
+          "hybrid",
+          "virtual event",
+          "virtual events",
+          "online event"
+        ]
+      },
+      "atributos_lexico": {
+        "matchmaking com IA": [
+          "matchmak",
+          "recommend",
+          "ai"
+        ],
+        "agenda e reuniões": [
+          "meeting",
+          "schedul",
+          "calendar"
+        ],
+        "integração com CRM": [
+          "crm",
+          "salesforce",
+          "hubspot",
+          "integrat"
+        ],
+        "mapa ou planta do evento": [
+          "map",
+          "floor plan",
+          "floorplan"
+        ],
+        "app white-label": [
+          "white-label",
+          "white label",
+          "branded app",
+          "your brand"
+        ],
+        "dados e ROI para organizador": [
+          "analytics",
+          "roi",
+          "report",
+          "data"
+        ],
+        "patrocinadores e expositores": [
+          "sponsor",
+          "exhibitor"
+        ],
+        "privacidade e GDPR": [
+          "gdpr",
+          "privacy",
+          "secure"
+        ]
+      },
+      "paginas": [
+        {
+          "url": "https://grip.events/event-matchmaking/",
+          "fornecedor": "Grip",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.grip.events/conferences",
+          "fornecedor": "Grip",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.swapcard.com/",
+          "fornecedor": "Swapcard",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.brella.io/",
+          "fornecedor": "Brella",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://whova.com/",
+          "fornecedor": "Whova",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.converve.com/",
+          "fornecedor": "Converve",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://lineupr.com/en/blog/conference-networking-apps",
+          "fornecedor": "LineUpr",
+          "tipo_pagina": "comparativo/listicle",
+          "origem": "painel_fonte"
+        },
+        {
+          "url": "https://www.guideflow.com/blog/event-networking-software",
+          "fornecedor": "Guideflow",
+          "tipo_pagina": "comparativo/listicle",
+          "origem": "busca"
+        },
+        {
+          "url": "https://www.b2match.com/",
+          "fornecedor": "b2match",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        }
+      ]
+    },
+    "syntheticlab": {
+      "nome": "Synthetic Lab",
+      "faq": {
+        "tipo": "faq_py",
+        "pasta": "synthetic_lab"
+      },
+      "categoria_pt": "personas sintéticas, respondentes sintéticos e grupos focais sintéticos",
+      "palavras_do_cliente": [
+        "synthetic personas",
+        "synthetic respondents",
+        "synthetic focus group",
+        "synthetic panel",
+        "digital twins",
+        "AI personas",
+        "synthetic data"
+      ],
+      "termos_categoria": [
+        "synthetic respondents",
+        "synthetic personas",
+        "synthetic panel",
+        "synthetic panels",
+        "synthetic users",
+        "synthetic research",
+        "synthetic data",
+        "digital twins",
+        "AI personas",
+        "synthetic audiences"
+      ],
+      "metodologias": {
+        "respondentes sintéticos": [
+          "synthetic respondents",
+          "synthetic respondent"
+        ],
+        "personas sintéticas": [
+          "synthetic personas",
+          "ai personas",
+          "personas",
+          "persona"
+        ],
+        "grupo focal sintético": [
+          "synthetic focus group",
+          "focus groups",
+          "focus group"
+        ],
+        "survey quantitativa sintética": [
+          "synthetic survey",
+          "quantitative",
+          "quotas",
+          "sample"
+        ],
+        "gêmeos digitais": [
+          "digital twin",
+          "digital twins"
+        ],
+        "dados sintéticos e boost de amostra": [
+          "synthetic data",
+          "boost",
+          "augment",
+          "augmentation"
+        ],
+        "validação contra pesquisa real": [
+          "validation",
+          "validated",
+          "benchmark",
+          "accuracy"
+        ]
+      },
+      "tipos_de_projeto": {
+        "teste de conceito": [
+          "concept test",
+          "concept testing",
+          "concepts"
+        ],
+        "pré-teste de questionário": [
+          "pre-test",
+          "pretest",
+          "survey wording"
+        ],
+        "segmentos difíceis de alcançar": [
+          "hard-to-reach",
+          "niche",
+          "low incidence"
+        ],
+        "teste de mensagem e criativo": [
+          "message testing",
+          "ad testing",
+          "creative",
+          "messaging"
+        ],
+        "pesquisa B2B": [
+          "b2b",
+          "decision makers"
+        ]
+      },
+      "atributos_lexico": {
+        "base nos dados do cliente": [
+          "your data",
+          "first-party",
+          "proprietary",
+          "own data",
+          "grounded"
+        ],
+        "precisão medida contra humanos": [
+          "accuracy",
+          "correlat",
+          "validat",
+          "benchmark",
+          "%"
+        ],
+        "resultado em minutos ou horas": [
+          "minutes",
+          "hours",
+          "instant",
+          "seconds"
+        ],
+        "custo menor que painel": [
+          "cost",
+          "cheaper",
+          "fraction"
+        ],
+        "entrevista aberta com a persona": [
+          "interview",
+          "chat",
+          "conversation",
+          "ask"
+        ],
+        "cotas e amostra": [
+          "quota",
+          "sample",
+          "segment"
+        ],
+        "segurança e privacidade": [
+          "privacy",
+          "gdpr",
+          "secure",
+          "soc 2"
+        ]
+      },
+      "paginas": [
+        {
+          "url": "https://www.delve.ai/",
+          "fornecedor": "Delve AI",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.electrictwin.com/",
+          "fornecedor": "Electric Twin",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.evidenza.ai/",
+          "fornecedor": "Evidenza",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.syntheticusers.com/",
+          "fornecedor": "Synthetic Users",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.yabble.com/",
+          "fornecedor": "Yabble",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.surveymonkey.com/learn/market-research/synthetic-respondents/",
+          "fornecedor": "SurveyMonkey",
+          "tipo_pagina": "blog",
+          "origem": "busca"
+        },
+        {
+          "url": "https://www.greenbook.org/insights/artificial-intelligence-and-machine-learning/synthetic-respondents-explained-what-they-are-how-they-work-and-when-to-trust-them",
+          "fornecedor": "GreenBook",
+          "tipo_pagina": "blog",
+          "origem": "painel_fonte"
+        },
+        {
+          "url": "https://nielseniq.com/global/en/insights/education/2024/the-rise-of-synthetic-respondents/",
+          "fornecedor": "NielsenIQ",
+          "tipo_pagina": "blog",
+          "origem": "busca"
+        },
+        {
+          "url": "https://research.aimultiple.com/synthetic-users/",
+          "fornecedor": "AIMultiple",
+          "tipo_pagina": "comparativo/listicle",
+          "origem": "busca"
+        }
+      ]
+    },
+    "surveyqa": {
+      "nome": "Survey QA",
+      "faq": {
+        "tipo": "site",
+        "url": "https://surveyqa.cassiai.com/"
+      },
+      "categoria_pt": "teste automático de questionário programado antes do campo",
+      "palavras_do_cliente": [
+        "survey testing",
+        "survey QA",
+        "skip logic testing",
+        "test every path",
+        "survey link testing",
+        "screenshots",
+        "dummy data"
+      ],
+      "termos_categoria": [
+        "survey testing",
+        "survey QA",
+        "test your survey",
+        "skip logic",
+        "survey logic",
+        "path simulator",
+        "automated testing",
+        "quality assurance",
+        "test data"
+      ],
+      "metodologias": {
+        "teste de lógica de salto": [
+          "skip logic",
+          "branching",
+          "display logic",
+          "routing"
+        ],
+        "simulação de caminhos": [
+          "path",
+          "paths",
+          "path simulator"
+        ],
+        "dados fictícios": [
+          "dummy data",
+          "test data",
+          "test responses",
+          "random data"
+        ],
+        "teste em dispositivos": [
+          "mobile",
+          "desktop",
+          "devices",
+          "browser"
+        ],
+        "revisão de questionário": [
+          "checklist",
+          "proofread",
+          "review",
+          "typos"
+        ]
+      },
+      "tipos_de_projeto": {
+        "survey de pesquisa de mercado": [
+          "market research",
+          "fieldwork",
+          "panel"
+        ],
+        "pesquisa domiciliar e de campo": [
+          "enumerator",
+          "household survey",
+          "field"
+        ],
+        "survey acadêmica": [
+          "qualtrics",
+          "irb",
+          "university"
+        ],
+        "teste de regressão de software": [
+          "regression",
+          "end-to-end",
+          "e2e"
+        ]
+      },
+      "atributos_lexico": {
+        "percorre todos os caminhos": [
+          "every path",
+          "all paths",
+          "path",
+          "route"
+        ],
+        "captura de telas": [
+          "screenshot",
+          "screen capture"
+        ],
+        "teste em celular e desktop": [
+          "mobile",
+          "desktop",
+          "device"
+        ],
+        "relatório de erros": [
+          "report",
+          "error",
+          "bug",
+          "issue"
+        ],
+        "dados de teste automáticos": [
+          "test data",
+          "dummy",
+          "random"
+        ],
+        "sem programação": [
+          "no code",
+          "no-code",
+          "without coding"
+        ],
+        "compatível com várias plataformas": [
+          "decipher",
+          "confirmit",
+          "qualtrics",
+          "any platform",
+          "platforms"
+        ]
+      },
+      "paginas": [
+        {
+          "url": "https://www.surveytester.com/",
+          "fornecedor": "SurveyTester",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://questra.ai/",
+          "fornecedor": "Questra",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.questionpro.com/blog/?p=1125974",
+          "fornecedor": "QuestionPro",
+          "tipo_pagina": "blog",
+          "origem": "painel_fonte"
+        },
+        {
+          "url": "https://playwright.dev/",
+          "fornecedor": "Playwright",
+          "tipo_pagina": "documentação",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://help.alchemer.com/help/testing-your-survey",
+          "fornecedor": "Alchemer",
+          "tipo_pagina": "documentação",
+          "origem": "busca"
+        },
+        {
+          "url": "https://sawtoothsoftware.com/resources/blog/posts/survey-checklist-5-things-to-test-before-fielding-your-survey",
+          "fornecedor": "Sawtooth Software",
+          "tipo_pagina": "blog",
+          "origem": "busca"
+        },
+        {
+          "url": "https://www.questionpro.com/blog/?p=1125899",
+          "fornecedor": "QuestionPro",
+          "tipo_pagina": "blog",
+          "origem": "busca"
+        },
+        {
+          "url": "https://data.poverty-action.org/data-quality/bench-testing.html",
+          "fornecedor": "Innovations for Poverty Action",
+          "tipo_pagina": "documentação",
+          "origem": "busca"
+        }
+      ]
+    },
+    "surveystudio": {
+      "nome": "Survey Studio",
+      "faq": {
+        "tipo": "faq_py",
+        "pasta": "survey_studio"
+      },
+      "categoria_pt": "survey gamificada, imersiva e contada em cenas",
+      "palavras_do_cliente": [
+        "gamified survey",
+        "immersive survey",
+        "respondent fatigue",
+        "engaging surveys",
+        "interactive survey",
+        "storytelling survey",
+        "mobile-first survey"
+      ],
+      "termos_categoria": [
+        "gamified survey",
+        "gamification",
+        "immersive survey",
+        "interactive survey",
+        "engaging surveys",
+        "conversational survey",
+        "survey engagement",
+        "respondent experience"
+      ],
+      "metodologias": {
+        "gamificação": [
+          "gamification",
+          "gamified",
+          "game"
+        ],
+        "survey conversacional": [
+          "conversational",
+          "one question at a time",
+          "chat"
+        ],
+        "storytelling e cenas": [
+          "story",
+          "storytelling",
+          "scenario",
+          "scenes",
+          "narrative"
+        ],
+        "survey em vídeo": [
+          "video survey",
+          "video responses",
+          "video"
+        ],
+        "survey mobile-first": [
+          "mobile-first",
+          "mobile"
+        ]
+      },
+      "tipos_de_projeto": {
+        "pesquisa de mercado com consumidor": [
+          "consumer research",
+          "market research"
+        ],
+        "pesquisa com jovens e geração Z": [
+          "gen z",
+          "young",
+          "youth"
+        ],
+        "feedback de cliente": [
+          "customer feedback",
+          "nps",
+          "csat"
+        ],
+        "formulários de marketing e leads": [
+          "lead generation",
+          "forms",
+          "quiz"
+        ]
+      },
+      "atributos_lexico": {
+        "taxa de conclusão maior": [
+          "completion",
+          "response rate",
+          "drop-off",
+          "dropout"
+        ],
+        "qualidade de dado melhor": [
+          "data quality",
+          "quality",
+          "speeding",
+          "straightlin"
+        ],
+        "design visual e marca": [
+          "design",
+          "brand",
+          "theme",
+          "templates"
+        ],
+        "lógica e personalização": [
+          "logic",
+          "personaliz",
+          "piping"
+        ],
+        "painel de campo ao vivo": [
+          "real-time",
+          "live",
+          "dashboard"
+        ],
+        "IA para criar a survey": [
+          "ai",
+          "generate"
+        ],
+        "integrações": [
+          "integrat",
+          "zapier",
+          "hubspot",
+          "salesforce"
+        ]
+      },
+      "paginas": [
+        {
+          "url": "https://www.typeform.com/",
+          "fornecedor": "Typeform",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.alchemer.com/resources/blog/using-gamification-in-online-surveys/",
+          "fornecedor": "Alchemer",
+          "tipo_pagina": "blog",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://datagame.io/",
+          "fornecedor": "Datagame",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.kantar.com/inspiration/research-services/3-survey-gamification-techniques-that-improve-data-quality-pf",
+          "fornecedor": "Kantar",
+          "tipo_pagina": "blog",
+          "origem": "busca"
+        },
+        {
+          "url": "https://www.research-live.com/article/features/more-than-a-game/id/4006083",
+          "fornecedor": "Research Live",
+          "tipo_pagina": "blog",
+          "origem": "busca"
+        },
+        {
+          "url": "https://surveysparrow.com/",
+          "fornecedor": "SurveySparrow",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.videoask.com/",
+          "fornecedor": "VideoAsk",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        }
+      ]
+    },
+    "shopperlab": {
+      "nome": "Shopper Insight Lab",
+      "faq": {
+        "tipo": "faq_py",
+        "pasta": "shopper_lab"
+      },
+      "categoria_pt": "teste de gôndola virtual e simulação de compra online para embalagem e shopper",
+      "palavras_do_cliente": [
+        "virtual shelf test",
+        "shelf test",
+        "pack test",
+        "virtual store",
+        "shopper research",
+        "findability",
+        "simulated shopping"
+      ],
+      "termos_categoria": [
+        "virtual shelf",
+        "shelf test",
+        "virtual store",
+        "pack testing",
+        "packaging research",
+        "shopper research",
+        "simulated shopping",
+        "virtual shopping"
+      ],
+      "metodologias": {
+        "teste de gôndola virtual": [
+          "virtual shelf",
+          "shelf test",
+          "shelf testing"
+        ],
+        "loja virtual simulada": [
+          "virtual store",
+          "simulated store",
+          "simstore",
+          "3d store"
+        ],
+        "teste de embalagem": [
+          "pack test",
+          "packaging",
+          "pack testing",
+          "package"
+        ],
+        "rastreamento ocular e atenção": [
+          "eye tracking",
+          "eye-tracking",
+          "attention",
+          "heatmap"
+        ],
+        "teste A/B monádico": [
+          "monadic",
+          "a/b",
+          "sequential monadic"
+        ],
+        "realidade virtual": [
+          "virtual reality",
+          "vr"
+        ]
+      },
+      "tipos_de_projeto": {
+        "redesign de embalagem": [
+          "redesign",
+          "pack design",
+          "new pack"
+        ],
+        "planograma e layout de gôndola": [
+          "planogram",
+          "shelf layout",
+          "placement"
+        ],
+        "lançamento de produto": [
+          "launch",
+          "new product",
+          "innovation"
+        ],
+        "preço e promoção no ponto de venda": [
+          "price",
+          "promotion",
+          "pricing"
+        ]
+      },
+      "atributos_lexico": {
+        "encontrabilidade (findability)": [
+          "findab",
+          "find"
+        ],
+        "compra com carrinho e orçamento": [
+          "cart",
+          "basket",
+          "budget"
+        ],
+        "comparação com concorrentes na gôndola": [
+          "competit",
+          "against"
+        ],
+        "normas e benchmarks": [
+          "norm",
+          "benchmark"
+        ],
+        "resultado rápido": [
+          "days",
+          "hours",
+          "fast",
+          "quick"
+        ],
+        "atenção visual e mapa de calor": [
+          "heatmap",
+          "attention",
+          "eye"
+        ],
+        "dashboards ao vivo": [
+          "dashboard",
+          "real-time",
+          "live"
+        ]
+      },
+      "paginas": [
+        {
+          "url": "https://www.ipsos.com/en-id/packaging-research",
+          "fornecedor": "Ipsos",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://aytm.com/post/shelf-test-best-practices",
+          "fornecedor": "aytm",
+          "tipo_pagina": "blog",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.testcartai.com/",
+          "fornecedor": "TestCart AI",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://eyesee-research.com/",
+          "fornecedor": "EyeSee",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.zappi.io/web/blog/3-reasons-why-you-need-to-do-a-virtual-shelf-test/",
+          "fornecedor": "Zappi",
+          "tipo_pagina": "blog",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.surveysensum.com/market-research/pack-testing-software",
+          "fornecedor": "SurveySensum",
+          "tipo_pagina": "produto",
+          "origem": "busca"
+        },
+        {
+          "url": "https://www.driveresearch.com/market-research-company-blog/packaging-testing-research-for-consumer-products/",
+          "fornecedor": "Drive Research",
+          "tipo_pagina": "blog",
+          "origem": "busca"
+        },
+        {
+          "url": "https://savanta.com/us/product-development/pack-optimization",
+          "fornecedor": "Savanta",
+          "tipo_pagina": "produto",
+          "origem": "busca"
+        },
+        {
+          "url": "https://www.simporter.com/",
+          "fornecedor": "Simporter",
+          "tipo_pagina": "produto",
+          "origem": "painel_fonte"
+        }
+      ]
+    },
+    "reviewpulse": {
+      "nome": "Review Pulse",
+      "faq": {
+        "tipo": "site",
+        "url": "https://reviewpulse.cassiai.com/"
+      },
+      "categoria_pt": "comparação de lojas com a concorrência por avaliações do Google e fluxo de clientes",
+      "palavras_do_cliente": [
+        "competitor review benchmarking",
+        "multi-location reputation",
+        "Google reviews analysis",
+        "foot traffic",
+        "store by store",
+        "local competitors",
+        "review topics"
+      ],
+      "termos_categoria": [
+        "reputation management",
+        "review management",
+        "competitive intelligence",
+        "location intelligence",
+        "foot traffic",
+        "multi-location",
+        "review analytics",
+        "competitive benchmarking",
+        "local SEO"
+      ],
+      "metodologias": {
+        "análise de avaliações online": [
+          "reviews",
+          "review analysis",
+          "online reviews"
+        ],
+        "benchmark competitivo local": [
+          "competitive benchmarking",
+          "benchmark",
+          "competitors",
+          "competitor"
+        ],
+        "análise de fluxo de visitantes": [
+          "foot traffic",
+          "visits",
+          "footfall",
+          "visitation"
+        ],
+        "análise de sentimento e tópicos": [
+          "sentiment",
+          "topics",
+          "themes"
+        ],
+        "SEO local": [
+          "local seo",
+          "local search",
+          "rankings",
+          "map pack"
+        ]
+      },
+      "tipos_de_projeto": {
+        "rede varejista multiloja": [
+          "multi-location",
+          "multi-store",
+          "locations",
+          "chain",
+          "franchise"
+        ],
+        "expansão e escolha de ponto": [
+          "site selection",
+          "expansion",
+          "new locations"
+        ],
+        "gestão de reputação": [
+          "reputation",
+          "respond to reviews"
+        ],
+        "inteligência de mercado local": [
+          "market intelligence",
+          "trade area",
+          "local market"
+        ]
+      },
+      "atributos_lexico": {
+        "comparação loja a loja": [
+          "location",
+          "store",
+          "each location",
+          "per location"
+        ],
+        "concorrentes próximos": [
+          "competitor",
+          "competit",
+          "nearby"
+        ],
+        "tópicos e sentimento das avaliações": [
+          "sentiment",
+          "topic",
+          "theme"
+        ],
+        "dado de fluxo de visitantes": [
+          "foot traffic",
+          "visit",
+          "footfall"
+        ],
+        "resposta a avaliações com IA": [
+          "respond",
+          "reply",
+          "response"
+        ],
+        "alertas e relatórios": [
+          "alert",
+          "report",
+          "dashboard"
+        ],
+        "várias fontes de avaliação": [
+          "google",
+          "yelp",
+          "facebook",
+          "tripadvisor",
+          "trustpilot"
+        ]
+      },
+      "paginas": [
+        {
+          "url": "https://birdeye.com/blog/competitive-intelligence-tools/",
+          "fornecedor": "Birdeye",
+          "tipo_pagina": "comparativo/listicle",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.placer.ai/",
+          "fornecedor": "Placer.ai",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://outscraper.com/",
+          "fornecedor": "Outscraper",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://reputation.com/",
+          "fornecedor": "Reputation",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.zonkafeedback.com/blog/best-tools-to-analyze-google-reviews-across-multiple-locations",
+          "fornecedor": "Zonka Feedback",
+          "tipo_pagina": "comparativo/listicle",
+          "origem": "busca"
+        },
+        {
+          "url": "https://martech.org/which-google-business-profile-metrics-matter-most-in-multi-location-competitive-research/",
+          "fornecedor": "MarTech",
+          "tipo_pagina": "blog",
+          "origem": "busca"
+        },
+        {
+          "url": "https://www.talkwalker.com/use-cases/location-insight",
+          "fornecedor": "Talkwalker",
+          "tipo_pagina": "produto",
+          "origem": "busca"
+        },
+        {
+          "url": "https://www.zoho.com/publish/reputation-pulse/location-level-review-insights-what-multi-store-businesses-should-track.html",
+          "fornecedor": "Zoho",
+          "tipo_pagina": "blog",
+          "origem": "busca"
+        },
+        {
+          "url": "https://www.kalibrate.com/",
+          "fornecedor": "Kalibrate",
+          "tipo_pagina": "produto",
+          "origem": "painel_fonte"
+        }
+      ]
+    },
+    "deskor": {
+      "nome": "Deskor",
+      "faq": {
+        "tipo": "site",
+        "url": "https://deskor.cassiai.com/"
+      },
+      "categoria_pt": "base de conhecimento de pesquisa e propostas a partir dos projetos passados",
+      "palavras_do_cliente": [
+        "insights repository",
+        "knowledge management",
+        "research knowledge base",
+        "ask your research",
+        "proposal automation",
+        "RFP response",
+        "past reports"
+      ],
+      "termos_categoria": [
+        "knowledge management",
+        "insights platform",
+        "insights repository",
+        "market intelligence",
+        "knowledge base",
+        "enterprise search",
+        "proposal software",
+        "RFP",
+        "answer engine"
+      ],
+      "metodologias": {
+        "repositório de insights": [
+          "repository",
+          "insights repository",
+          "centralize",
+          "centralise"
+        ],
+        "busca semântica e resposta": [
+          "search",
+          "answers",
+          "ask",
+          "answer engine"
+        ],
+        "síntese de pesquisas anteriores": [
+          "synthesis",
+          "synthesize",
+          "summar"
+        ],
+        "geração de propostas e RFP": [
+          "proposal",
+          "proposals",
+          "rfp",
+          "rfps",
+          "tender"
+        ],
+        "gestão do conhecimento": [
+          "knowledge management",
+          "knowledge base"
+        ]
+      },
+      "tipos_de_projeto": {
+        "time de insights corporativo": [
+          "insights teams",
+          "consumer insights",
+          "cmi"
+        ],
+        "agência de pesquisa": [
+          "agency",
+          "agencies"
+        ],
+        "resposta a RFP e licitação": [
+          "rfp",
+          "tender",
+          "bid"
+        ],
+        "onboarding e base interna": [
+          "onboarding",
+          "internal knowledge",
+          "employees"
+        ]
+      },
+      "atributos_lexico": {
+        "pergunte em linguagem natural": [
+          "ask",
+          "question",
+          "natural language",
+          "chat"
+        ],
+        "resposta com fonte citada": [
+          "source",
+          "citation",
+          "cited",
+          "reference"
+        ],
+        "centraliza relatórios": [
+          "centrali",
+          "repository",
+          "one place",
+          "single source"
+        ],
+        "geração de propostas e decks": [
+          "proposal",
+          "deck",
+          "rfp",
+          "draft"
+        ],
+        "integrações com Drive, SharePoint e Slack": [
+          "sharepoint",
+          "google drive",
+          "slack",
+          "teams",
+          "integrat"
+        ],
+        "permissões e segurança": [
+          "permission",
+          "secure",
+          "soc 2",
+          "gdpr",
+          "iso"
+        ],
+        "adoção e compartilhamento": [
+          "share",
+          "newsletter",
+          "adoption"
+        ]
+      },
+      "paginas": [
+        {
+          "url": "https://www.stravito.com/",
+          "fornecedor": "Stravito",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.marketlogicsoftware.com/",
+          "fornecedor": "Market Logic",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.getguru.com/",
+          "fornecedor": "Guru",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://bloomfire.com/",
+          "fornecedor": "Bloomfire",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.glean.com/",
+          "fornecedor": "Glean",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.dynata.com/why-dynata/resources/blog/sharpr-ai-powered-knowledge-management-platform/",
+          "fornecedor": "Dynata (Sharpr)",
+          "tipo_pagina": "blog",
+          "origem": "painel_fonte"
+        },
+        {
+          "url": "https://www.questionpro.com/blog/knowledge-management-tools/",
+          "fornecedor": "QuestionPro",
+          "tipo_pagina": "comparativo/listicle",
+          "origem": "painel_fonte"
+        },
+        {
+          "url": "https://heymarvin.com/",
+          "fornecedor": "Marvin",
+          "tipo_pagina": "produto",
+          "origem": "painel_fonte"
+        },
+        {
+          "url": "https://loopio.com/",
+          "fornecedor": "Loopio",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        }
+      ]
+    },
+    "simulator": {
+      "nome": "Simulator",
+      "faq": {
+        "tipo": "faq_py",
+        "pasta": "synthetic_simulator"
+      },
+      "categoria_pt": "simulação de decisões com gêmeos digitais de clientes e consumidores sintéticos em loja ou agência virtual",
+      "palavras_do_cliente": [
+        "customer digital twin",
+        "simulate price change",
+        "synthetic consumers",
+        "virtual store simulation",
+        "what-if scenarios",
+        "agent-based simulation",
+        "predict customer reaction"
+      ],
+      "termos_categoria": [
+        "digital twin",
+        "digital twins",
+        "simulation",
+        "simulated populations",
+        "synthetic customers",
+        "agent-based",
+        "predictive",
+        "what-if",
+        "virtual store"
+      ],
+      "metodologias": {
+        "gêmeo digital de cliente": [
+          "digital twin",
+          "digital twins"
+        ],
+        "simulação baseada em agentes": [
+          "agent-based",
+          "agents",
+          "multi-agent",
+          "generative agents"
+        ],
+        "cenários what-if": [
+          "what-if",
+          "scenario",
+          "scenarios"
+        ],
+        "consumidores sintéticos": [
+          "synthetic customers",
+          "synthetic consumers",
+          "synthetic",
+          "simulated"
+        ],
+        "previsão e backtest": [
+          "predict",
+          "forecast",
+          "backtest",
+          "accuracy"
+        ]
+      },
+      "tipos_de_projeto": {
+        "teste de preço": [
+          "price",
+          "pricing",
+          "price change"
+        ],
+        "promoção e fidelidade": [
+          "promotion",
+          "promotions",
+          "loyalty"
+        ],
+        "loja ou agência bancária virtual": [
+          "store",
+          "branch",
+          "layout",
+          "virtual store"
+        ],
+        "lançamento de produto": [
+          "launch",
+          "new product"
+        ],
+        "política pública e opinião": [
+          "election",
+          "policy",
+          "public opinion"
+        ]
+      },
+      "atributos_lexico": {
+        "base nos dados do cliente": [
+          "your data",
+          "first-party",
+          "customer data",
+          "proprietary",
+          "calibrat"
+        ],
+        "precisão medida": [
+          "accuracy",
+          "%",
+          "backtest",
+          "validat"
+        ],
+        "escala de milhares de agentes": [
+          "thousands",
+          "millions",
+          "population",
+          "scale"
+        ],
+        "resultado antes do lançamento": [
+          "before launch",
+          "before you launch",
+          "risk"
+        ],
+        "ambiente 3D ou espacial": [
+          "3d",
+          "spatial",
+          "layout",
+          "floor"
+        ],
+        "explicação do porquê": [
+          "why",
+          "explain",
+          "reasoning"
+        ]
+      },
+      "paginas": [
+        {
+          "url": "https://aaru.com/",
+          "fornecedor": "Aaru",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.simile.ai/",
+          "fornecedor": "Simile",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://nqub.com/",
+          "fornecedor": "nqub",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.bain.com/insights/synthetic-customers-earn-their-stripes/",
+          "fornecedor": "Bain",
+          "tipo_pagina": "blog",
+          "origem": "busca"
+        },
+        {
+          "url": "https://www.pwc.com/us/en/industries/consumer-markets/library/retail-invisible-focus-group.html",
+          "fornecedor": "PwC",
+          "tipo_pagina": "blog",
+          "origem": "busca"
+        },
+        {
+          "url": "https://arxiv.org/abs/2312.14095",
+          "fornecedor": "arXiv (RetailSynth)",
+          "tipo_pagina": "acadêmico",
+          "origem": "painel_fonte"
+        },
+        {
+          "url": "https://www.dimensionlabs.io/",
+          "fornecedor": "Dimension Labs",
+          "tipo_pagina": "produto",
+          "origem": "painel_fonte"
+        },
+        {
+          "url": "https://vylo.is/",
+          "fornecedor": "Vylo",
+          "tipo_pagina": "produto",
+          "origem": "painel_fonte"
+        }
+      ]
+    },
+    "shelflab": {
+      "nome": "Shelf-Lab",
+      "faq": {
+        "tipo": "faq_py",
+        "pasta": "shelf_lab"
+      },
+      "categoria_pt": "visão computacional sobre as câmeras da loja para medir a interação do shopper com a gôndola",
+      "palavras_do_cliente": [
+        "computer vision retail analytics",
+        "existing CCTV",
+        "shopper behavior analytics",
+        "shelf interaction",
+        "dwell time",
+        "anonymous tracking",
+        "in-store analytics"
+      ],
+      "termos_categoria": [
+        "computer vision",
+        "retail analytics",
+        "in-store analytics",
+        "video analytics",
+        "shopper analytics",
+        "store analytics",
+        "shelf analytics",
+        "edge AI"
+      ],
+      "metodologias": {
+        "visão computacional": [
+          "computer vision",
+          "vision ai",
+          "video analytics"
+        ],
+        "análise de comportamento do shopper": [
+          "shopper behavior",
+          "shopper behaviour",
+          "customer behavior",
+          "customer behaviour"
+        ],
+        "mapa de calor e tempo de permanência": [
+          "heatmap",
+          "heat map",
+          "dwell",
+          "dwell time"
+        ],
+        "contagem de fluxo": [
+          "footfall",
+          "people counting",
+          "traffic",
+          "foot traffic"
+        ],
+        "processamento na borda": [
+          "edge",
+          "on-premise",
+          "on-device"
+        ]
+      },
+      "tipos_de_projeto": {
+        "interação com a gôndola": [
+          "shelf",
+          "pick up",
+          "product interaction",
+          "touch"
+        ],
+        "ruptura e reposição": [
+          "out-of-stock",
+          "out of stock",
+          "on-shelf availability",
+          "restock"
+        ],
+        "prevenção de perdas": [
+          "loss prevention",
+          "theft",
+          "shrink"
+        ],
+        "filas e checkout": [
+          "queue",
+          "checkout"
+        ],
+        "loja autônoma": [
+          "autonomous",
+          "frictionless",
+          "checkout-free"
+        ]
+      },
+      "atributos_lexico": {
+        "usa as câmeras já instaladas": [
+          "existing camera",
+          "existing cctv",
+          "existing cameras",
+          "cctv"
+        ],
+        "anônimo e sem reconhecimento facial": [
+          "anonym",
+          "no facial",
+          "privacy",
+          "pii",
+          "gdpr"
+        ],
+        "processamento na borda": [
+          "edge"
+        ],
+        "métricas de parada, toque e pega": [
+          "dwell",
+          "pick",
+          "touch",
+          "interact",
+          "engage"
+        ],
+        "mapa de calor": [
+          "heatmap",
+          "heat map"
+        ],
+        "integração com vendas e PDV": [
+          "pos",
+          "sales",
+          "conversion"
+        ],
+        "alertas em tempo real": [
+          "real-time",
+          "alert"
+        ]
+      },
+      "paginas": [
+        {
+          "url": "https://standard.ai/",
+          "fornecedor": "Standard AI",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.eschersense.com/",
+          "fornecedor": "EscherSense",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.sensormatic.com/resources/ar/2024/leverage-in-store-cctv",
+          "fornecedor": "Sensormatic",
+          "tipo_pagina": "blog",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://www.trigoretail.com/",
+          "fornecedor": "Trigo",
+          "tipo_pagina": "produto",
+          "origem": "painel_lider"
+        },
+        {
+          "url": "https://aws.amazon.com/blogs/industries/smart-store-analytics-creating-profitable-retail-insights/",
+          "fornecedor": "AWS",
+          "tipo_pagina": "blog",
+          "origem": "busca"
+        },
+        {
+          "url": "https://networkbuilders.intel.com/blog/leverage-in-store-cctv-systems-for-smart-retail-solution",
+          "fornecedor": "Intel",
+          "tipo_pagina": "blog",
+          "origem": "busca"
+        },
+        {
+          "url": "https://arxiv.org/abs/2302.12935",
+          "fornecedor": "arXiv (Pletcher)",
+          "tipo_pagina": "acadêmico",
+          "origem": "busca"
+        },
+        {
+          "url": "https://wiki.seeedstudio.com/retail_analytics/",
+          "fornecedor": "Seeed",
+          "tipo_pagina": "documentação",
+          "origem": "painel_fonte"
+        }
+      ]
+    },
+    "shadowai": {
+      "nome": "Shadow AI",
+      "faq": {
+        "tipo": "faq_py",
+        "pasta": "shadow_ai"
+      },
+      "categoria_pt": "uso seguro de IA generativa: impedir vazamento de dado de cliente, registrar prompts e anonimizar antes do modelo",
+      "palavras_do_cliente": [
+        "shadow AI",
+        "AI data leakage",
+        "DLP for ChatGPT",
+        "prompt logging",
+        "PII redaction",
+        "AI governance",
+        "acceptable use policy"
+      ],
+      "termos_categoria": [
+        "shadow AI",
+        "AI security",
+        "data loss prevention",
+        "DLP",
+        "AI governance",
+        "generative AI security",
+        "AI usage control",
+        "prompt security"
+      ],
+      "metodologias": {
+        "prevenção de perda de dados (DLP)": [
+          "dlp",
+          "data loss prevention"
+        ],
+        "governança de IA": [
+          "ai governance",
+          "governance",
+          "acceptable use",
+          "policy"
+        ],
+        "anonimização e redação de PII": [
+          "redact",
+          "redaction",
+          "anonymi",
+          "mask",
+          "pii"
+        ],
+        "registro e auditoria de prompts": [
+          "prompt logging",
+          "audit",
+          "logging",
+          "visibility",
+          "monitor"
+        ],
+        "segurança de navegador e endpoint": [
+          "browser",
+          "endpoint",
+          "extension"
+        ]
+      },
+      "tipos_de_projeto": {
+        "descoberta de IA não autorizada": [
+          "discover",
+          "discovery",
+          "unsanctioned",
+          "inventory"
+        ],
+        "política de uso aceitável": [
+          "acceptable use",
+          "policy",
+          "policies"
+        ],
+        "conformidade regulatória": [
+          "gdpr",
+          "hipaa",
+          "compliance",
+          "eu ai act"
+        ],
+        "habilitar IA com segurança": [
+          "enable",
+          "safely",
+          "secure adoption",
+          "sanctioned"
+        ]
+      },
+      "atributos_lexico": {
+        "bloqueio de colagem e upload sensível": [
+          "paste",
+          "upload",
+          "block"
+        ],
+        "anonimização antes do modelo": [
+          "redact",
+          "anonymi",
+          "mask",
+          "sanitiz"
+        ],
+        "registro de prompts por usuário": [
+          "log",
+          "audit",
+          "visibility",
+          "user"
+        ],
+        "descoberta de ferramentas de IA em uso": [
+          "discover",
+          "inventory",
+          "unsanctioned",
+          "shadow"
+        ],
+        "coaching do usuário em tempo real": [
+          "coach",
+          "educat",
+          "nudge",
+          "warn"
+        ],
+        "classificação de dado sensível": [
+          "classif",
+          "sensitive data",
+          "detect"
+        ],
+        "conformidade (GDPR, HIPAA, SOC 2)": [
+          "gdpr",
+          "hipaa",
+          "soc 2",
+          "compliance"
+        ]
+      },
+      "paginas": [
+        {
+          "url": "https://www.paloaltonetworks.com/cyberpedia/what-is-shadow-ai",
+          "fornecedor": "Palo Alto Networks",
+          "tipo_pagina": "blog",
+          "origem": "busca"
+        },
+        {
+          "url": "https://nordlayer.com/blog/dlp-for-chatgpt/",
+          "fornecedor": "NordLayer",
+          "tipo_pagina": "blog",
+          "origem": "busca"
+        },
+        {
+          "url": "https://www.acronis.com/en/blog/posts/prevent-ai-data-leakage/",
+          "fornecedor": "Acronis",
+          "tipo_pagina": "blog",
+          "origem": "busca"
+        },
+        {
+          "url": "https://learn.microsoft.com/en-us/purview/deploymentmodels/depmod-data-leak-shadow-ai-step3",
+          "fornecedor": "Microsoft Purview",
+          "tipo_pagina": "documentação",
+          "origem": "busca"
+        },
+        {
+          "url": "https://www.manageengine.com/data-security/blog/tracking-employees-use-of-shadow-and-genai-services.html",
+          "fornecedor": "ManageEngine",
+          "tipo_pagina": "blog",
+          "origem": "busca"
+        },
+        {
+          "url": "https://www.ibm.com/think/insights/security-risk-shadow-AI",
+          "fornecedor": "IBM",
+          "tipo_pagina": "blog",
+          "origem": "busca"
+        },
+        {
+          "url": "https://www.harmonic.security/",
+          "fornecedor": "Harmonic Security",
+          "tipo_pagina": "produto",
+          "origem": "busca"
+        },
+        {
+          "url": "https://www.nightfall.ai/",
+          "fornecedor": "Nightfall",
+          "tipo_pagina": "produto",
+          "origem": "busca"
+        },
+        {
+          "url": "https://layerxsecurity.com/",
+          "fornecedor": "LayerX",
+          "tipo_pagina": "produto",
+          "origem": "busca"
+        }
+      ]
+    }
+  },
+  "buscas": [
+    {
+      "categoria": "qualilab",
+      "consulta": "best AI qualitative data analysis software for focus group transcripts 2026",
+      "idioma": "en",
+      "provedor": "WebSearch",
+      "executada_em": "2026-11-30",
+      "resultados": [
+        "https://lumivero.com/resources/blog/best-qualitative-data-analysis-software/",
+        "https://chattermill.com/blog/best-qualitative-data-analysis-software",
+        "https://dovetail.com/ux/ai-for-qualitative-data-analysis/",
+        "https://www.looppanel.com/blog/focus-group-analysis-software",
+        "https://www.entropik.io/resources/blog-articles/best-ai-tools-for-thematic-analysis",
+        "https://greatquestion.co/blog/qualitative-data-analysis-software",
+        "https://gitnux.org/best/focus-group-analysis-software/",
+        "https://listenlabs.ai/articles/?p=680"
+      ]
+    },
+    {
+      "categoria": "dashlab",
+      "consulta": "best market research dashboard software crosstabs significance testing",
+      "idioma": "en",
+      "provedor": "WebSearch",
+      "executada_em": "2026-11-30",
+      "resultados": [
+        "https://www.qresearchsoftware.com/crosstab-software",
+        "https://greenbook.org/market-research-firms/crosstabulation",
+        "https://blog.flexmr.net/7-best-market-research-dashboards",
+        "https://www.voxco.com/analytics/",
+        "https://www.infotools.com/our-resources/10-features-to-look-for-in-survey-dashboard-software",
+        "https://wss.pollfish.com/resources/blog/market-research/survey-software-with-data-analysis-tools/"
+      ]
+    },
+    {
+      "categoria": "videolab",
+      "consulta": "AI video analysis tools for ethnographic consumer research video diaries",
+      "idioma": "en",
+      "provedor": "WebSearch",
+      "executada_em": "2026-11-30",
+      "resultados": [
+        "https://www.greenbook.org/insights/the-prompt-ai/scaling-human-insights-with-ai-ethnographies-dishwashing-tales",
+        "https://indeemo.com/video-survey-tool",
+        "https://indeemo.com/resources/blog/focus-group-video-analysis",
+        "https://www.research-live.com/article/news/field-notes-and-quallieai-integrate-for-video-research-analysis/id/5148413",
+        "https://www.ipsos.com/en/seeing-the-unseen"
+      ]
+    },
+    {
+      "categoria": "diarylab",
+      "consulta": "best mobile diary study tools WhatsApp research",
+      "idioma": "en",
+      "provedor": "WebSearch",
+      "executada_em": "2026-11-30",
+      "resultados": [
+        "https://www.house-of-communication.com/de/en/newsroom/2019/12/diary-studies-with-whatsapp.html",
+        "https://www.askable.com/blog/leveraging-whatsapp-for-insightful-diary-studies",
+        "https://lifeat.tails.com/whatsapp-diary-study",
+        "https://looppanel.com/blog/diary-study-tools",
+        "https://formative.jmir.org/2026/1/e84032"
+      ]
+    },
+    {
+      "categoria": "communitylab",
+      "consulta": "best event networking matchmaking app for conferences",
+      "idioma": "en",
+      "provedor": "WebSearch",
+      "executada_em": "2026-11-30",
+      "resultados": [
+        "https://g2.com/categories/event-networking-and-matchmaking",
+        "https://www.grip.events/conferences",
+        "https://grip.events/event-matchmaking/",
+        "https://lineupr.com/en/blog/conference-networking-apps",
+        "https://www.guideflow.com/blog/event-networking-software",
+        "https://sourceforge.net/software/event-matchmaking/"
+      ]
+    },
+    {
+      "categoria": "syntheticlab",
+      "consulta": "best synthetic respondents synthetic personas market research tools",
+      "idioma": "en",
+      "provedor": "WebSearch",
+      "executada_em": "2026-11-30",
+      "resultados": [
+        "https://surveymonkey.com/learn/market-research/synthetic-respondents/",
+        "https://nielseniq.com/global/en/insights/education/2024/the-rise-of-synthetic-respondents",
+        "https://greenbook.org/insights/artificial-intelligence-and-machine-learning/synthetic-respondents-explained-what-they-are-how-they-work-and-when-to-trust-them",
+        "https://research.aimultiple.com/synthetic-users",
+        "https://www.bain.com/insights/synthetic-customers-earn-their-stripes/"
+      ]
+    },
+    {
+      "categoria": "surveyqa",
+      "consulta": "automated survey testing software QA skip logic before fieldwork",
+      "idioma": "en",
+      "provedor": "WebSearch",
+      "executada_em": "2026-11-30",
+      "resultados": [
+        "https://www.questionpro.com/blog/?p=1125974",
+        "https://data.poverty-action.org/data-quality/bench-testing.html",
+        "https://help.alchemer.com/help/testing-your-survey",
+        "https://sawtoothsoftware.com/resources/blog/posts/survey-checklist-5-things-to-test-before-fielding-your-survey",
+        "https://intercom.help/mx8/en/articles/10076805-validating-complex-surveys"
+      ]
+    },
+    {
+      "categoria": "surveystudio",
+      "consulta": "gamified survey platforms immersive surveys reduce respondent fatigue",
+      "idioma": "en",
+      "provedor": "WebSearch",
+      "executada_em": "2026-11-30",
+      "resultados": [
+        "https://www.kantar.com/inspiration/research-services/3-survey-gamification-techniques-that-improve-data-quality-pf",
+        "https://www.alchemer.com/?p=3855",
+        "https://www.research-live.com/article/features/more-than-a-game/id/4006083"
+      ]
+    },
+    {
+      "categoria": "shopperlab",
+      "consulta": "best virtual shelf testing tools packaging shopper research",
+      "idioma": "en",
+      "provedor": "WebSearch",
+      "executada_em": "2026-11-30",
+      "resultados": [
+        "https://www.zappi.io/web/blog/3-reasons-why-you-need-to-do-a-virtual-shelf-test/",
+        "https://aytm.com/post/shelf-test-best-practices",
+        "https://www.surveysensum.com/market-research/pack-testing-software",
+        "https://savanta.com/us/product-development/pack-optimization",
+        "https://www.ipsos.com/en-id/packaging-research",
+        "https://www.driveresearch.com/market-research-company-blog/packaging-testing-research-for-consumer-products/"
+      ]
+    },
+    {
+      "categoria": "reviewpulse",
+      "consulta": "competitive review benchmarking multi-location retail Google reviews foot traffic tools",
+      "idioma": "en",
+      "provedor": "WebSearch",
+      "executada_em": "2026-11-30",
+      "resultados": [
+        "https://www.zonkafeedback.com/blog/best-tools-to-analyze-google-reviews-across-multiple-locations",
+        "https://talkwalker.com/use-cases/location-insight",
+        "https://birdeye.com/blog/competitive-intelligence-tools/",
+        "https://martech.org/which-google-business-profile-metrics-matter-most-in-multi-location-competitive-research/",
+        "https://www.zoho.com/publish/reputation-pulse/location-level-review-insights-what-multi-store-businesses-should-track.html"
+      ]
+    },
+    {
+      "categoria": "deskor",
+      "consulta": "best insights knowledge management platform market research repository AI 2026",
+      "idioma": "en",
+      "provedor": "WebSearch",
+      "executada_em": "2026-11-30",
+      "resultados": [
+        "https://www.g2.com/categories/insight-engines",
+        "https://dynata.com/why-dynata/resources/blog/sharpr-ai-powered-knowledge-management-platform",
+        "https://www.questionpro.com/blog/knowledge-management-tools/",
+        "https://slashdot.org/software/p/Stravito/alternatives"
+      ]
+    },
+    {
+      "categoria": "simulator",
+      "consulta": "customer digital twin simulation pricing reaction AI tools synthetic consumers store simulation",
+      "idioma": "en",
+      "provedor": "WebSearch",
+      "executada_em": "2026-11-30",
+      "resultados": [
+        "https://www.pwc.com/us/en/industries/consumer-markets/library/retail-invisible-focus-group.html",
+        "https://arxiv.org/html/2312.14095v1",
+        "https://bain.com/insights/synthetic-customers-earn-their-stripes"
+      ]
+    },
+    {
+      "categoria": "shelflab",
+      "consulta": "computer vision shopper behavior analytics existing CCTV shelf interaction privacy",
+      "idioma": "en",
+      "provedor": "WebSearch",
+      "executada_em": "2026-11-30",
+      "resultados": [
+        "https://aws.amazon.com/blogs/industries/smart-store-analytics-creating-profitable-retail-insights",
+        "https://networkbuilders.intel.com/blog/leverage-in-store-cctv-systems-for-smart-retail-solution",
+        "https://www.sensormatic.com/resources/ar/2024/leverage-in-store-cctv",
+        "https://arxiv.org/abs/2302.12935",
+        "https://retailwire.com/?p=5756"
+      ]
+    },
+    {
+      "categoria": "shadowai",
+      "consulta": "best shadow AI tools prevent employees pasting sensitive data into ChatGPT prompt logging anonymization",
+      "idioma": "en",
+      "provedor": "WebSearch",
+      "executada_em": "2026-11-30",
+      "resultados": [
+        "https://www.acronis.com/en/blog/posts/prevent-ai-data-leakage/",
+        "https://www.ibm.com/think/insights/security-risk-shadow-AI",
+        "https://paloaltonetworks.com/cyberpedia/what-is-shadow-ai",
+        "https://www.manageengine.com/data-security/blog/tracking-employees-use-of-shadow-and-genai-services.html",
+        "https://learn.microsoft.com/purview/deploymentmodels/depmod-data-leak-shadow-ai-step3",
+        "https://nordlayer.com/blog/dlp-for-chatgpt/"
+      ]
+    }
+  ],
+  "consolidado": {
+    "_abertura": {
+      "titulo": "Os líderes de cada categoria vendem pela pergunta de negócio do cliente, e os diferenciais da CassiAI aparecem em menos da metade das páginas deles",
+      "paragrafos": [
+        "**Três descobertas.** Primeira: as páginas que mais pesam listam as perguntas de decisão que o produto responde, escritas como o cliente diria. Qual embalagem leva à compra, o que acontece se o concorrente baixar o preço, por que uma loja da rede tem nota menor. Essas frases viram FAQ e título de vídeo sem adaptação.",
+        "Segunda: o que a CassiAI faz de diferente quase não aparece nos líderes. Análise do que acontece na imagem do vídeo está em 3 de 8 páginas e evidência com timestamp em 2. Lembrete automático de tarefa no diário está em 2 de 9. Captura de tela no teste de questionário está em 2 de 8. Anonimização antes do modelo está em 3 de 8 páginas de IA segura. Proposta gerada a partir do acervo está em 4 de 9 plataformas de conhecimento. Esses são os espaços livres para conteúdo.",
+        "Terceira: a pergunta \"por que usar isto e não um chatbot de IA\" aparece nos líderes de análise qualitativa, de dashboard e de personas sintéticas, e os comparativos de terceiros respondem com FAQ e tabela no fim da página. O FAQ do QualiLab já responde a essa pergunta. Os do Dash Lab e do Synthetic Lab ainda não.",
+        "As categorias com mais pergunta dos líderes sem resposta no nosso FAQ são Shopper Insight Lab (29), Simulator (21), QualiLab, Community Lab e Synthetic Lab (16 cada). Survey QA (2), Survey Studio (1) e Shelf-Lab (0) já cobrem quase tudo o que os líderes perguntam."
+      ]
+    },
+    "qualilab": {
+      "titulo": "Na análise qualitativa, todo líder transcreve e resume, e os comparativos premiam quem leva cada tema de volta à fala",
+      "leitura": "Transcrição, temas automáticos, colaboração e integrações aparecem em 9 de 9 páginas, então nenhum deles diferencia. A citação rastreável aparece em 8 e é o critério que os comparativos de terceiros usam para separar ferramenta de pesquisa de chatbot. Os quatro comparativos lidos fecham com FAQ e tabela.",
+      "pautas": [
+        {
+          "pergunta_faq": "A IA consegue fazer análise temática de entrevistas sozinha, ou o pesquisador ainda precisa validar os temas?",
+          "artigo": "Análise temática com IA: o que a máquina acelera, o que continua com o analista e como conferir cada tema na transcrição.",
+          "post": "Um estudo cego publicado em 2026 comparou a codificação por IA com a de codificadores humanos num mesmo grupo focal. O post conta o resultado e o que ele pede de quem assina o relatório.",
+          "video": "Trinta segundos clicando de um tema até a fala exata do participante que sustenta aquele tema."
+        },
+        {
+          "pergunta_faq": "Em quantos idiomas dá para transcrever e analisar um grupo focal com IA?",
+          "artigo": "Grupo focal em vários países: transcrição, tradução e análise no idioma original sem perder a nuance da fala.",
+          "post": "O mesmo achado dito em português, espanhol e inglês, e o que muda quando a análise lê no idioma original.",
+          "video": "Um trecho de grupo em espanhol virando achado em português com a fala original ao lado."
+        },
+        {
+          "pergunta_faq": "Como reaproveitar achados de estudos qualitativos anteriores num projeto novo?",
+          "artigo": "Do relatório arquivado ao conhecimento acumulado: como organizar estudos qualitativos para que o próximo projeto comece de onde o último parou.",
+          "post": "Quantas vezes a mesma pergunta de pesquisa foi respondida na sua empresa nos últimos três anos?",
+          "video": "Uma pergunta feita a todos os grupos de um ano inteiro, com a resposta e as falas de cada estudo."
+        },
+        {
+          "pergunta_faq": "Meus dados de cliente ficam seguros quando a análise qualitativa usa IA?",
+          "artigo": "Segurança em análise qualitativa com IA: onde ficam as gravações, quem acessa e o que os times de compras perguntam.",
+          "post": "As cinco perguntas de segurança que o jurídico do cliente faz antes de liberar gravação de grupo para uma ferramenta de IA.",
+          "video": "O caminho de uma gravação de grupo desde o envio até o relatório, mostrado etapa por etapa."
+        },
+        {
+          "pergunta_faq": "Qual a diferença entre um software tradicional de análise qualitativa e uma plataforma de IA para pesquisa?",
+          "artigo": "Codificação manual assistida ou análise feita por agentes: como escolher pelo tipo de projeto, pelo prazo e pela exigência de rastreabilidade.",
+          "post": "Quando vale codificar à mão e quando vale deixar a primeira leitura com a IA.",
+          "video": "A mesma transcrição analisada dos dois jeitos, lado a lado, com o tempo de cada um."
+        }
+      ]
+    },
+    "dashlab": {
+      "titulo": "Seis de oito líderes de dashboard de pesquisa vendem o relatório que se atualiza sozinho a cada onda do tracker",
+      "leitura": "Tabulação cruzada e teste de significância aparecem em 6 de 8 páginas, e a promessa que se repete é atualização automática de dados (7) com exportação para PowerPoint (5). As perguntas literais dos líderes são de operação: como montar banners em massa, como saber se a diferença é significativa e como achar as tabelas que importam.",
+      "pautas": [
+        {
+          "pergunta_faq": "Como saber se a diferença entre dois grupos numa tabela cruzada é estatisticamente significativa?",
+          "artigo": "Teste de significância em tabela cruzada explicado para quem lê o relatório: letra de coluna, seta, base mínima e o erro mais comum.",
+          "post": "Dois números diferentes na tabela e a pergunta que o cliente sempre faz: essa diferença é real?",
+          "video": "Uma tabela com a letra de significância aparecendo ao lado de cada número e a base logo abaixo."
+        },
+        {
+          "pergunta_faq": "Como montar dezenas de tabelas cruzadas de uma vez sem refazer tudo a cada onda do tracker?",
+          "artigo": "Banner de tabulação para tracking de marca: como estruturar uma vez e atualizar a cada onda sem retrabalho.",
+          "post": "Quanto tempo o seu time gasta remontando as mesmas tabelas a cada onda?",
+          "video": "A onda nova chegando e o painel inteiro se atualizando em segundos."
+        },
+        {
+          "pergunta_faq": "Por que não usar um chatbot de IA (ChatGPT, Copilot, Gemini, Claude e outros) para analisar a base de uma pesquisa quantitativa?",
+          "artigo": "Chatbot genérico e base de survey: ponderação, base pequena e teste de significância, os três pontos em que a resposta sai errada.",
+          "post": "Pedimos a um chatbot genérico para ler uma base ponderada. O post mostra onde o número saiu diferente.",
+          "video": "O mesmo cruzamento feito pelo chatbot e pelo painel de pesquisa, com a diferença destacada."
+        },
+        {
+          "pergunta_faq": "Como mostrar a base e o teste de significância ao lado de cada número num dashboard de tracking de marca?",
+          "artigo": "O que todo dashboard de tracking precisa mostrar para o cliente confiar no número: base, onda, ponderação e significância.",
+          "post": "Número sem base ao lado é opinião. Três exemplos de leitura errada que a base evitaria.",
+          "video": "Um gráfico de tracking ganhando base e significância em cada ponto."
+        },
+        {
+          "pergunta_faq": "Como achar as tabelas mais relevantes num estudo com centenas de cruzamentos?",
+          "artigo": "Da pilha de tabelas ao achado: como priorizar cruzamentos por significância, tamanho do efeito e pergunta de negócio.",
+          "post": "Um estudo com 400 tabelas costuma ter cinco que mudam a decisão. Como chegar nelas primeiro.",
+          "video": "Centenas de tabelas filtradas até as cinco com diferença significativa."
+        }
+      ]
+    },
+    "videolab": {
+      "titulo": "Só três de oito páginas de vídeo etnográfico analisam o que acontece na imagem, e só duas mostram o timestamp como evidência",
+      "leitura": "As páginas líderes vendem escala, app para o participante, transcrição e clipes. Quase todas analisam a fala transcrita. O caso de etnografia com IA que os assistentes citam, publicado em veículo de terceiros, mede o que aparece na tela. Comportamento observado com timestamp é o espaço menos ocupado da categoria.",
+      "pautas": [
+        {
+          "pergunta_faq": "A IA consegue analisar o que o consumidor faz no vídeo, além do que ele fala?",
+          "artigo": "Fala e comportamento: o que a análise de vídeo por IA enxerga na imagem que a transcrição deixa de fora.",
+          "post": "O participante disse que lava a louça em dez minutos. O vídeo mostrou outra coisa.",
+          "video": "Um mesmo vídeo de uso em casa com a fala de um lado e o comportamento medido do outro."
+        },
+        {
+          "pergunta_faq": "Quão confiável é a análise de vídeo por IA para tomar decisão de produto?",
+          "artigo": "Como conferir uma conclusão tirada de vídeo: timestamp, trecho e revisão humana em cada achado.",
+          "post": "Toda conclusão de vídeo precisa de um minuto e um segundo onde ela pode ser vista.",
+          "video": "Clique na conclusão e o vídeo abre exatamente no segundo que a sustenta."
+        },
+        {
+          "pergunta_faq": "De onde dá para importar vídeos de diários, entrevistas e testes de uso em casa para análise?",
+          "artigo": "Do celular do participante ao relatório: formatos, plataformas de origem e o que muda na análise.",
+          "post": "Os vídeos do seu último estudo estão espalhados em quantos lugares?",
+          "video": "Vídeos de três origens diferentes entrando num mesmo projeto."
+        },
+        {
+          "pergunta_faq": "Que tipos de estudo cabem em análise de vídeo etnográfico com IA?",
+          "artigo": "Teste de uso em casa, rotina de consumo, jornada de compra e teste de produto: o que medir em cada um.",
+          "post": "Quatro estudos de vídeo e o indicador de comportamento que faz sentido em cada um.",
+          "video": "Quatro cenas curtas, cada uma com o indicador que a análise extrai."
+        },
+        {
+          "pergunta_faq": "Como transformar horas de vídeo de consumidor em clipes que o cliente assiste em cinco minutos?",
+          "artigo": "Clipes de evidência: como escolher, cortar e ordenar trechos de vídeo para apresentar um achado.",
+          "post": "Ninguém do cliente assiste a 40 horas de vídeo, e cinco minutos bem escolhidos resolvem.",
+          "video": "Quarenta horas de material virando um reel de cinco minutos com um achado por trecho."
+        }
+      ]
+    },
+    "diarylab": {
+      "titulo": "O WhatsApp já aparece em cinco de nove páginas de estudo de diário, e só duas prometem lembrete automático de tarefa",
+      "leitura": "As páginas falam de recrutamento (8), análise com IA (8) e mídia rica (7). O canal de mensagem virou termo comum da categoria. Lembrete de tarefa pendente e sondagem automática, que seguram o participante até o último dia, quase não aparecem.",
+      "pautas": [
+        {
+          "pergunta_faq": "Como garantir a qualidade das respostas num diário feito pelo WhatsApp?",
+          "artigo": "Qualidade em diário por mensagem: instruções curtas, sondagem na hora e checagem de cada entrada.",
+          "post": "Uma entrada de diário de uma linha e a pergunta de sondagem que transforma essa linha em achado.",
+          "video": "Uma resposta curta do participante recebendo a pergunta de aprofundamento em segundos."
+        },
+        {
+          "pergunta_faq": "Como evitar que o participante abandone o estudo de diário no meio?",
+          "artigo": "Lembretes, ritmo e incentivo: o que segura o participante num diário de vários dias.",
+          "post": "O terceiro dia é quando o diário costuma esvaziar. O que fazer antes dele.",
+          "video": "O participante esquece a tarefa e o lembrete chega no horário certo, pelo próprio celular."
+        },
+        {
+          "pergunta_faq": "Como recrutar participantes para um estudo de diário móvel?",
+          "artigo": "Recrutamento para diário móvel: perfil, triagem, consentimento e incentivo.",
+          "post": "Quem aceita escrever um diário por dez dias, e como achar essas pessoas.",
+          "video": "Do convite ao primeiro registro, o caminho do participante em 30 segundos."
+        },
+        {
+          "pergunta_faq": "Que tipos de pergunta e de mídia o participante pode mandar num diário pelo celular?",
+          "artigo": "Texto, foto, áudio e vídeo: qual formato pedir em cada tarefa do diário.",
+          "post": "Uma foto da despensa conta mais que três parágrafos sobre hábito de compra.",
+          "video": "Quatro tarefas, quatro formatos de resposta e o que cada um revela."
+        },
+        {
+          "pergunta_faq": "Como analisar centenas de entradas de diário com fotos, áudios e vídeos?",
+          "artigo": "Da entrada solta ao padrão: como organizar e analisar um diário com centenas de registros.",
+          "post": "Trezentas entradas, dez dias, um padrão que ninguém tinha visto.",
+          "video": "Entradas de vários dias se agrupando em temas na tela."
+        }
+      ]
+    },
+    "communitylab": {
+      "titulo": "Oito de nove apps de networking de evento prometem dado de ROI para o organizador e falam em reunião qualificada",
+      "leitura": "Matchmaking, agenda de reuniões e engajamento aparecem em 8 de 9 páginas, e congresso, feira e evento híbrido estão em quase todas. Integração com CRM aparece em 6. As perguntas que os líderes respondem e o nosso FAQ não responde são de confiança e operação: quão certa é a recomendação, o que acontece quando alguém cancela e como integrar com a inscrição.",
+      "pautas": [
+        {
+          "pergunta_faq": "Quão precisas são as recomendações de quem encontrar num app de matchmaking de evento?",
+          "artigo": "Como funciona o matchmaking de evento: dados de inscrição, interesses, comportamento no app e o que melhora a recomendação.",
+          "post": "A recomendação de quem encontrar é tão boa quanto as perguntas da inscrição.",
+          "video": "Um participante preenchendo três interesses e recebendo as cinco pessoas certas para conhecer."
+        },
+        {
+          "pergunta_faq": "O app de networking do evento integra com o CRM e com o sistema de inscrição?",
+          "artigo": "Do crachá ao CRM: como levar as reuniões do evento para o funil comercial sem planilha.",
+          "post": "Todo contato feito no congresso que não chega ao CRM é um contato perdido.",
+          "video": "Uma reunião marcada no app aparecendo no CRM do expositor."
+        },
+        {
+          "pergunta_faq": "Como medir quantas reuniões qualificadas um congresso gerou?",
+          "artigo": "ROI de evento: reuniões agendadas, realizadas e qualificadas, e como mostrar isso ao patrocinador.",
+          "post": "O patrocinador quer saber com quantas pessoas conversou no evento.",
+          "video": "O painel do organizador contando reuniões em tempo real durante o evento."
+        },
+        {
+          "pergunta_faq": "O que acontece quando alguém cancela uma reunião marcada pelo app do evento?",
+          "artigo": "Agenda de reuniões em congresso: cancelamento, remarcação e sugestão de substituto.",
+          "post": "Uma reunião cancelada pode virar outra reunião boa no mesmo horário.",
+          "video": "O cancelamento chegando e o app sugerindo outro encontro no mesmo horário."
+        },
+        {
+          "pergunta_faq": "Como mostrar no mapa do evento quem o participante deveria encontrar agora?",
+          "artigo": "Mapa ao vivo e networking: como a localização no evento ajuda a fechar encontros.",
+          "post": "No intervalo de um congresso há poucos minutos para achar a pessoa certa.",
+          "video": "O mapa do evento acendendo as pessoas recomendadas perto do participante."
+        }
+      ]
+    },
+    "syntheticlab": {
+      "titulo": "Precisão medida contra respondentes reais e base nos dados do próprio cliente aparecem em nove de nove páginas de pesquisa sintética",
+      "leitura": "A categoria se define por confiança. As páginas prometem base nos dados do cliente, entrevista aberta com a persona e precisão comparada a humanos. Os artigos de terceiros mais citados explicam quando confiar e quando não. Falta no nosso FAQ a pergunta que os líderes respondem de frente: por que usar isto e não um modelo de linguagem genérico.",
+      "pautas": [
+        {
+          "pergunta_faq": "Por que usar uma plataforma de personas sintéticas em vez de pedir a um chatbot de IA (ChatGPT, Copilot, Gemini, Claude e outros) que finja ser o consumidor?",
+          "artigo": "Persona de prompt e persona construída com pesquisa: base de dados, consistência entre respostas e validação.",
+          "post": "Pedimos a um chatbot genérico que respondesse como uma mãe de dois filhos. O post mostra o que mudou quando a persona foi construída com pesquisa real.",
+          "video": "A mesma pergunta feita a uma persona de prompt e a uma persona construída com dados, lado a lado."
+        },
+        {
+          "pergunta_faq": "Como medir se um respondente sintético responde como o consumidor real?",
+          "artigo": "Validação de pesquisa sintética: como comparar com uma amostra real e qual diferença é aceitável.",
+          "post": "A pergunta certa sobre dados sintéticos é quanto eles erram e onde.",
+          "video": "Duas curvas de resposta, real e sintética, sobrepostas pergunta a pergunta."
+        },
+        {
+          "pergunta_faq": "Dá para criar personas sintéticas confiáveis com poucos dados de pesquisa?",
+          "artigo": "Quanto dado é preciso para uma persona sintética: estudos anteriores, segmentação e o limite de cada base.",
+          "post": "Dez grupos focais antigos podem virar uma persona que responde a perguntas novas.",
+          "video": "Estudos antigos entrando e a persona respondendo a uma pergunta que ninguém fez a ela."
+        },
+        {
+          "pergunta_faq": "Posso rodar um estudo quantitativo com respondentes sintéticos e cotas?",
+          "artigo": "Survey sintética com cotas: como desenhar a amostra, o que medir e quando ir a campo com pessoas.",
+          "post": "Cota de idade, região e classe social numa amostra sintética montada em minutos.",
+          "video": "Uma amostra sintética sendo montada por cota e a primeira tabela saindo."
+        },
+        {
+          "pergunta_faq": "Quais cuidados de segurança e privacidade valem para personas criadas com dados de cliente?",
+          "artigo": "Dados de cliente em pesquisa sintética: anonimização, separação por cliente e o que o jurídico pergunta.",
+          "post": "Uma persona construída com dados de cliente precisa da mesma proteção que a base original.",
+          "video": "O caminho do dado de pesquisa até a persona, com cada etapa de proteção."
+        }
+      ]
+    },
+    "surveyqa": {
+      "titulo": "Só duas de oito páginas sobre teste de questionário prometem captura de tela, e a maioria ainda ensina checklist manual",
+      "leitura": "Relatório de erros (6) e teste em celular e desktop (5) são as promessas mais repetidas. Percorrer todos os caminhos aparece em 3 páginas e a captura de tela em 2. Os guias de plataformas de survey e de institutos de campo vendem o teste como checklist humano, e é esse formato que os assistentes citam.",
+      "pautas": [
+        {
+          "pergunta_faq": "Os links de redirecionamento e as telas de encerramento do survey funcionam em todos os caminhos?",
+          "artigo": "Telas de encerramento, cotas cheias e redirecionamento para o painel: o que testar no fim do questionário.",
+          "post": "O erro mais caro de um survey costuma estar na última tela.",
+          "video": "Cada caminho do questionário terminando na tela certa, um depois do outro."
+        },
+        {
+          "pergunta_faq": "Como testar um questionário traduzido para vários países antes do campo?",
+          "artigo": "Survey multipaís: tradução, texto que estoura a tela no celular e lógica que muda por país.",
+          "post": "A mesma pergunta em três idiomas e o botão que sumiu na versão em alemão.",
+          "video": "Capturas de tela da mesma pergunta em três idiomas e dois celulares."
+        },
+        {
+          "pergunta_faq": "O que testar antes de colocar um survey em campo?",
+          "artigo": "Checklist de teste de questionário: lógica, cotas, textos, dispositivos e base de dados, com o que dá para automatizar em cada item.",
+          "post": "Cinco testes antes do campo e quais deles ainda são feitos à mão.",
+          "video": "O checklist sendo marcado sozinho enquanto o teste automático roda."
+        },
+        {
+          "pergunta_faq": "Como gerar dados de teste para conferir a base antes do campo?",
+          "artigo": "Dados fictícios de survey: como gerar, o que conferir na base exportada e como achar variável vazia.",
+          "post": "Uma base de teste revela o erro que nenhuma tela mostra.",
+          "video": "Respostas fictícias entrando e a base de teste mostrando a variável que ficou vazia."
+        },
+        {
+          "pergunta_faq": "Quanto tempo leva testar um questionário com muitos saltos?",
+          "artigo": "Teste manual e teste automático de questionário: tempo, cobertura de caminhos e evidência por tela.",
+          "post": "Um questionário com doze saltos tem mais caminhos do que uma pessoa consegue testar numa tarde.",
+          "video": "Um contador de caminhos subindo enquanto as capturas de tela se acumulam."
+        }
+      ]
+    },
+    "surveystudio": {
+      "titulo": "Seis de sete páginas de survey envolvente prometem mais taxa de conclusão, e só duas falam em qualidade de dado",
+      "leitura": "Design e marca (7), IA para criar a survey (6) e taxa de conclusão (6) dominam. Os textos de terceiros que os assistentes citam, de institutos e de veículo do setor, perguntam outra coisa: se a gamificação melhora o dado ou só a experiência. Essa é a pergunta que a categoria ainda responde mal.",
+      "pautas": [
+        {
+          "pergunta_faq": "Survey gamificada melhora a qualidade do dado ou só deixa a pesquisa mais agradável?",
+          "artigo": "Gamificação e qualidade de dado: atenção, respostas apressadas e o que os estudos acadêmicos mostram.",
+          "post": "Uma survey bonita com as mesmas perguntas cansativas continua cansativa.",
+          "video": "A mesma pergunta numa grade tradicional e numa cena interativa, com o tempo de resposta de cada uma."
+        },
+        {
+          "pergunta_faq": "Como desenhar uma survey que reduz o cansaço do respondente?",
+          "artigo": "Cansaço do respondente: tamanho, esforço por pergunta, repetição e o que muda com uma narrativa.",
+          "post": "Três sinais na base de que o respondente cansou antes do fim.",
+          "video": "Uma survey longa sendo redesenhada em cenas curtas."
+        },
+        {
+          "pergunta_faq": "Contar a pesquisa como uma história, em cenas, muda as respostas?",
+          "artigo": "Survey em cenas: quando a narrativa ajuda, quando atrapalha e como medir o efeito.",
+          "post": "Uma cena bem escrita coloca o respondente no momento da compra.",
+          "video": "A abertura de uma survey contada em cenas, do ponto de vista do respondente."
+        },
+        {
+          "pergunta_faq": "Gamificação funciona com qualquer público ou depende de quem responde?",
+          "artigo": "Público e gamificação: jovens, profissionais e público sênior, e o formato que funciona com cada um.",
+          "post": "O jogo que engaja o estudante pode irritar o diretor de compras.",
+          "video": "Três públicos respondendo à mesma pergunta em formatos diferentes."
+        },
+        {
+          "pergunta_faq": "Como acompanhar o campo ao vivo numa survey interativa?",
+          "artigo": "Painel de campo: cotas, abandono por cena e qualidade de resposta enquanto o campo roda.",
+          "post": "Saber em que cena o respondente abandona vale mais que a taxa de conclusão final.",
+          "video": "O painel de campo mostrando a cena com mais abandono em tempo real."
+        }
+      ]
+    },
+    "shopperlab": {
+      "titulo": "Os líderes de teste de gôndola vendem pela pergunta de negócio: qual embalagem vende, se o produto é achado e se o planograma novo cresce a categoria",
+      "leitura": "É a categoria com mais perguntas literais (75) e com mais lacuna no nosso FAQ (29). As páginas dos líderes listam as perguntas do gerente de marca como estrutura da página, e a comparação com a concorrência na mesma gôndola aparece em 7 de 9. Varejo e bens de consumo são as verticais declaradas.",
+      "pautas": [
+        {
+          "pergunta_faq": "Qual embalagem tem mais chance de levar à compra quando está ao lado da concorrência na gôndola?",
+          "artigo": "Teste de embalagem em contexto competitivo: destaque, encontrabilidade e intenção de compra na mesma gôndola.",
+          "post": "Uma embalagem pode ganhar no teste isolado e perder na gôndola cheia.",
+          "video": "Duas versões de embalagem na mesma gôndola e o carrinho do shopper decidindo."
+        },
+        {
+          "pergunta_faq": "Uma gôndola online simula de verdade a experiência de compra na loja?",
+          "artigo": "Gôndola virtual e loja física: o que a simulação reproduz, o que ela deixa de fora e como calibrar.",
+          "post": "Carrinho, orçamento e concorrentes na prateleira mudam a resposta do shopper.",
+          "video": "Um respondente fazendo compra com carrinho e orçamento numa gôndola online."
+        },
+        {
+          "pergunta_faq": "Como saber se o shopper encontra o meu produto na gôndola em poucos segundos?",
+          "artigo": "Encontrabilidade: como medir o tempo até achar o produto e o que a embalagem muda nesse tempo.",
+          "post": "Se o shopper não acha em cinco segundos, ele compra o vizinho.",
+          "video": "Um cronômetro rodando enquanto o shopper procura o produto na gôndola."
+        },
+        {
+          "pergunta_faq": "Um planograma novo aumenta as vendas da categoria? Como testar antes de mudar a loja?",
+          "artigo": "Teste de planograma: layout, posição e bloco de marca simulados antes da mudança física.",
+          "post": "Mudar a gôndola da rede inteira sem teste é uma aposta cara.",
+          "video": "O mesmo corredor com dois planogramas e a categoria vendendo diferente."
+        },
+        {
+          "pergunta_faq": "Como triar várias rotas de embalagem rápido antes da validação final?",
+          "artigo": "Triagem de rotas de embalagem: quantas testar, que indicador usar e quando ir para a validação.",
+          "post": "Seis rotas criativas, uma semana, duas finalistas.",
+          "video": "Seis embalagens entrando e duas saindo, com o motivo de cada corte."
+        }
+      ]
+    },
+    "reviewpulse": {
+      "titulo": "Oito de oito páginas comparam loja a loja com o concorrente próximo, e só quatro juntam fluxo de visitantes às avaliações",
+      "leitura": "Comparação por loja, concorrente próximo e alertas aparecem em todas as páginas lidas. As perguntas dos líderes são de gerente de rede: por que uma loja tem nota menor, se a reclamação é local ou da rede inteira e como os assistentes de IA leem a reputação da loja. O cruzamento com fluxo de visitantes está em metade das páginas.",
+      "pautas": [
+        {
+          "pergunta_faq": "Por que uma loja da rede tem nota menor que as outras no Google?",
+          "artigo": "Diagnóstico por loja: como ler as avaliações de uma unidade contra as da rede e contra o concorrente da mesma rua.",
+          "post": "A nota média da rede esconde a loja que está puxando a reputação para baixo.",
+          "video": "O mapa da rede com uma loja acendendo em vermelho e os temas das avaliações dela."
+        },
+        {
+          "pergunta_faq": "Como separar um problema local de um problema da rede inteira olhando as avaliações?",
+          "artigo": "Reclamação local ou da rede: como agrupar temas de avaliação por loja e por região.",
+          "post": "A mesma reclamação em uma loja é problema de gerente. Em vinte lojas, é problema de processo.",
+          "video": "Um tema de reclamação aparecendo em uma loja e depois em várias."
+        },
+        {
+          "pergunta_faq": "Qual a diferença entre gerir avaliações e analisar avaliações?",
+          "artigo": "Responder avaliações e aprender com elas: dois trabalhos diferentes com dados iguais.",
+          "post": "Responder a cada avaliação cuida do cliente. Analisar todas cuida da operação.",
+          "video": "Uma avaliação respondida e, ao lado, o padrão que ela revela junto com outras cem."
+        },
+        {
+          "pergunta_faq": "Como os assistentes de IA leem as avaliações da minha loja quando alguém pergunta onde comprar?",
+          "artigo": "Reputação local e assistentes de IA: como avaliações e respostas entram na resposta que o cliente recebe.",
+          "post": "Quando alguém pergunta a um assistente de IA qual loja visitar, suas avaliações respondem por você.",
+          "video": "A pergunta ao assistente de IA e as avaliações que sustentam a resposta."
+        },
+        {
+          "pergunta_faq": "Como cruzar avaliações do Google com fluxo de visitantes para comparar minha loja com a concorrência?",
+          "artigo": "Reputação e visita na mesma tela: o que muda quando a nota da loja aparece ao lado do fluxo da região.",
+          "post": "Nota alta com fluxo caindo diz uma coisa. Nota baixa com fluxo subindo diz outra.",
+          "video": "Duas linhas no mesmo gráfico, nota e fluxo, para a loja e para o concorrente vizinho."
+        }
+      ]
+    },
+    "deskor": {
+      "titulo": "Nove de nove plataformas de conhecimento prometem resposta com a fonte citada, e só quatro transformam o acervo em proposta",
+      "leitura": "Pergunta em linguagem natural, resposta com fonte e integração com Drive, SharePoint e Slack estão em todas as páginas. O termo de categoria é gestão do conhecimento e busca corporativa. Gerar proposta e deck a partir de projetos passados aparece em menos da metade, e a página que faz disso o produto fala de licitação em geral, sem falar de pesquisa.",
+      "pautas": [
+        {
+          "pergunta_faq": "Como evitar que a IA invente resposta ao consultar relatórios antigos da empresa?",
+          "artigo": "Resposta com fonte: como uma base de conhecimento de pesquisa mostra o relatório e a página de onde veio cada frase.",
+          "post": "Uma resposta sem fonte é uma opinião da máquina.",
+          "video": "A pergunta, a resposta e o clique que abre o relatório original na página certa."
+        },
+        {
+          "pergunta_faq": "Como montar uma proposta de pesquisa reaproveitando os melhores projetos anteriores da agência?",
+          "artigo": "Da pasta de propostas antigas à proposta nova: método, cronograma e escopo reaproveitados com critério.",
+          "post": "A melhor proposta da agência já foi escrita. Ela está numa pasta de 2023.",
+          "video": "Um briefing entrando e a proposta saindo com trechos de três projetos anteriores."
+        },
+        {
+          "pergunta_faq": "Quais integrações uma base de conhecimento de pesquisa precisa ter?",
+          "artigo": "Drive, SharePoint, e-mail e chat: onde o conhecimento do time de insights está guardado e como reunir.",
+          "post": "O conhecimento do seu time está em quantos lugares diferentes?",
+          "video": "Arquivos de quatro lugares entrando numa base única."
+        },
+        {
+          "pergunta_faq": "Por que a gestão do conhecimento importa para um time de insights?",
+          "artigo": "Pesquisa repetida, briefing refeito e achado esquecido: o que um time de insights perde sem memória organizada.",
+          "post": "Quantas vezes sua empresa pagou pela mesma resposta?",
+          "video": "Uma pergunta nova e três estudos antigos que já tinham a resposta."
+        },
+        {
+          "pergunta_faq": "Como manter permissões e confidencialidade de cliente numa base de conhecimento com IA?",
+          "artigo": "Permissão por cliente e por projeto: como uma agência usa IA sobre o acervo sem misturar dados de clientes.",
+          "post": "O dado do cliente A nunca pode aparecer na resposta para o cliente B.",
+          "video": "Dois usuários fazendo a mesma pergunta e recebendo respostas de acervos diferentes."
+        }
+      ]
+    },
+    "simulator": {
+      "titulo": "Quem lidera em simulação vende pela pergunta de decisão: o que acontece se o concorrente baixar o preço, qual conceito vence e qual segmento priorizar",
+      "leitura": "As páginas de simulação listam dezenas de perguntas de negócio como corpo da página (53 perguntas literais em 6 páginas). Precisão medida e explicação do porquê se repetem. Ambiente espacial de loja ou agência aparece em duas páginas, e uma delas trata de agência bancária.",
+      "pautas": [
+        {
+          "pergunta_faq": "O que acontece com a minha demanda se o principal concorrente baixar o preço? Dá para simular antes?",
+          "artigo": "Simulação de reação a preço: como clientes sintéticos construídos com dados próprios respondem a um movimento da concorrência.",
+          "post": "O concorrente baixou o preço na segunda. Na terça você já sabe quem vai trocar de marca?",
+          "video": "Um preço caindo na tela e os segmentos de cliente reagindo um a um."
+        },
+        {
+          "pergunta_faq": "Como testar o layout de uma loja ou agência antes da inauguração?",
+          "artigo": "Loja ou agência virtual: consumidores sintéticos circulando pelo espaço antes da obra.",
+          "post": "Mudar a planta depois da inauguração custa uma obra nova.",
+          "video": "Consumidores sintéticos andando numa planta de agência e a fila se formando no ponto errado."
+        },
+        {
+          "pergunta_faq": "Como validar uma simulação de consumidores com dados históricos antes de confiar nela?",
+          "artigo": "Backtest de simulação: rodar o passado, comparar com o que aconteceu e medir o erro.",
+          "post": "Antes de prever o próximo trimestre, a simulação precisa acertar o último.",
+          "video": "A simulação rodando um lançamento antigo e a curva prevista encostando na real."
+        },
+        {
+          "pergunta_faq": "Qual combinação de preço, benefício e embalagem convence o cliente a experimentar um produto novo?",
+          "artigo": "Combinações de oferta: como simular dezenas de variações antes de escolher as que vão a campo.",
+          "post": "Quarenta combinações de oferta e a simulação apontando as três que vale testar com pessoas.",
+          "video": "Variações de oferta sendo testadas e ranqueadas em sequência."
+        },
+        {
+          "pergunta_faq": "Simulação de consumidores ajuda a escolher entre conceitos de produto antes do teste com pessoas?",
+          "artigo": "Triagem de conceitos com simulação: o que ela responde, onde erra e como ela entra antes da pesquisa de campo.",
+          "post": "A simulação escolhe os finalistas. A pesquisa com pessoas confirma o vencedor.",
+          "video": "Cinco conceitos entrando na simulação e dois seguindo para o campo."
+        }
+      ]
+    },
+    "shelflab": {
+      "titulo": "Seis de seis páginas de visão computacional no varejo tratam de anonimato e privacidade, e só metade usa as câmeras que a loja já tem",
+      "leitura": "Anonimato e ausência de reconhecimento facial estão em todas as páginas lidas, e o artigo acadêmico sobre regulação de vídeo no varejo é fonte dos assistentes. Integração com vendas aparece em 5. Parada, toque e pega na gôndola aparecem em 3. O FAQ atual já cobre as perguntas literais dos líderes, então o espaço está em artigo e vídeo.",
+      "pautas": [
+        {
+          "pergunta_faq": "Dá para medir o comportamento do shopper com as câmeras de segurança que a loja já tem?",
+          "artigo": "Câmeras existentes e visão computacional: o que dá para medir, o que muda na instalação e o que fica igual.",
+          "post": "A loja já grava o shopper o dia inteiro. Quase ninguém mede o que acontece na gôndola.",
+          "video": "Uma câmera de segurança comum e, por cima da imagem, as contagens de parada e pega."
+        },
+        {
+          "pergunta_faq": "Como medir quantos shoppers param, tocam e levam um produto sem identificar ninguém?",
+          "artigo": "Funil da gôndola: parada, toque e pega medidos de forma anônima, e como ler cada etapa.",
+          "post": "Muita gente para, pouca gente pega. O funil da gôndola mostra onde o produto perde a venda.",
+          "video": "Um funil sendo montado em tempo real a partir do vídeo da gôndola."
+        },
+        {
+          "pergunta_faq": "Visão computacional na loja está de acordo com a LGPD e o GDPR?",
+          "artigo": "Vídeo no varejo e privacidade: anonimização, processamento local e o que a regulação pede.",
+          "post": "Medir comportamento sem saber quem é a pessoa é o padrão que a regulação está pedindo.",
+          "video": "O vídeo original e a versão anonimizada lado a lado, com as métricas intactas."
+        },
+        {
+          "pergunta_faq": "Como ligar o comportamento na gôndola às vendas do PDV?",
+          "artigo": "Do toque à venda: como cruzar interação na gôndola com o cupom fiscal para medir conversão por produto.",
+          "post": "Dez pessoas pegaram o produto. Três compraram. O que aconteceu com as outras sete?",
+          "video": "A interação na gôndola e a venda do caixa aparecendo na mesma linha do tempo."
+        },
+        {
+          "pergunta_faq": "Que decisões de gôndola mudam quando a loja mede a interação do shopper?",
+          "artigo": "Layout, ponto extra e material de ponto de venda: decisões que melhoram com dado de interação.",
+          "post": "A ponta de gôndola mais disputada da loja pode ser a que menos converte.",
+          "video": "Duas pontas de gôndola comparadas por parada, toque e pega."
+        }
+      ]
+    },
+    "shadowai": {
+      "titulo": "Oito de oito páginas sobre IA não autorizada prometem bloquear e registrar o que o funcionário cola no chatbot, e só três anonimizam antes do modelo",
+      "leitura": "Bloqueio de colagem, classificação de dado sensível, descoberta de ferramentas e registro de prompts estão em todas as páginas. O termo dominante é shadow AI, seguido de DLP e governança de IA. As perguntas dos líderes discutem se bloquear tudo resolve e qual a diferença entre só detectar e bloquear. Anonimizar o dado e liberar o uso da IA aparece pouco.",
+      "pautas": [
+        {
+          "pergunta_faq": "Bloquear todas as ferramentas de IA não autorizadas resolve o vazamento de dado de cliente?",
+          "artigo": "Bloquear ou liberar com proteção: por que a proibição empurra o time para a conta pessoal no celular.",
+          "post": "Toda empresa que proibiu IA tem funcionário usando IA pelo celular.",
+          "video": "O funcionário bloqueado no computador abrindo o chatbot no celular."
+        },
+        {
+          "pergunta_faq": "Como uma agência de pesquisa deixa o time usar IA sem colar dado de cliente numa conta pessoal de chatbot?",
+          "artigo": "IA segura em agência de pesquisa: política de uso, ferramenta aprovada, registro e anonimização.",
+          "post": "O analista cola a base do cliente no chatbot porque precisa entregar no prazo.",
+          "video": "Um prompt com nome e telefone de respondente saindo anonimizado antes de chegar ao modelo."
+        },
+        {
+          "pergunta_faq": "Qual a diferença entre só detectar e bloquear o envio de dado sensível para uma IA?",
+          "artigo": "Detectar, alertar, anonimizar ou bloquear: os quatro níveis de controle e quando usar cada um.",
+          "post": "Detectar depois que o dado saiu é relatório de incidente.",
+          "video": "O mesmo prompt passando pelos quatro níveis de controle."
+        },
+        {
+          "pergunta_faq": "Como registrar cada prompt por usuário para auditoria sem travar o trabalho do time?",
+          "artigo": "Registro de prompts: o que guardar, por quanto tempo e quem pode consultar.",
+          "post": "Quando o cliente pergunta quem usou IA no projeto dele, a resposta precisa existir.",
+          "video": "O painel de auditoria filtrando os prompts de um projeto e de um usuário."
+        },
+        {
+          "pergunta_faq": "Como descobrir quais ferramentas de IA o time já usa sem autorização?",
+          "artigo": "Inventário de IA: como mapear o uso real antes de escrever a política.",
+          "post": "A política de IA escrita sem saber o que o time usa já nasce velha.",
+          "video": "Uma lista de ferramentas de IA aparecendo conforme o tráfego do time é mapeado."
+        }
+      ]
+    }
+  }
+}
