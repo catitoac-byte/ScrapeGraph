@@ -370,6 +370,7 @@ The dashboard itself is restricted to clients with an active project, and those 
 """
 
 ROBOTS = """User-agent: *
+Content-Signal: search=yes, ai-input=yes, ai-train=yes
 Allow: /
 Disallow: /painel
 Disallow: /v/

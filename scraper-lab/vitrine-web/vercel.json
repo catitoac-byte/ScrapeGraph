@@ -15,6 +15,19 @@
         {
           "key": "Referrer-Policy",
           "value": "strict-origin-when-cross-origin"
+        },
+        {
+          "key": "Link",
+          "value": "</llms.txt>; rel=\"describedby\"; type=\"text/plain\", </.well-known/search>; rel=\"search\"; type=\"text/markdown\", </sitemap.xml>; rel=\"sitemap\"; type=\"application/xml\""
+        }
+      ]
+    },
+    {
+      "source": "/((?!painel|v/|api).*)",
+      "headers": [
+        {
+          "key": "Vary",
+          "value": "Accept"
         }
       ]
     },
