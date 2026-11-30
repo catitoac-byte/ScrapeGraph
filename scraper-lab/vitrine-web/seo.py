@@ -21,7 +21,6 @@ import os
 import re
 import subprocess
 from datetime import datetime, timezone
-from pathlib import Path
 
 SITE = "https://reviewpulse.cassiai.com"
 CASSI = "https://www.cassiai.com"
@@ -381,10 +380,11 @@ Sitemap: {site}/sitemap.xml
 
 
 # Artigos do blog que linkam o Review Pulse. Mesma regra de
-# cassiai-product-sites/gerar.py: tabela posts do Supabase, status publicado e
-# published_at já passado na hora da geração. A chave é a publicável (só
-# leitura). CASSI_SUPABASE_URL e CASSI_SUPABASE_KEY trocam as duas; sem rede a
-# página sai sem a seção, com um aviso; CASSI_SEM_ARTIGOS=1 gera sem consultar.
+# cassiai-product-sites/gerar.py: endpoint público https://www.cassiai.com/api/posts
+# (os JSON de content/blog/posts do site principal), status publicado e
+# published_at já passado na hora da geração. Não precisa de chave.
+# CASSI_POSTS_URL troca o endereço; sem rede a página sai sem a seção, com um
+# aviso; CASSI_SEM_ARTIGOS=1 gera sem consultar.
 ARTIGOS_MAX = 6
 ARTIGOS_TITULO = {"en": "Articles on this subject", "pt": "Artigos sobre o tema", "es": "Artículos sobre el tema"}
 ARTIGOS_APOIO = {"en": "From the CassiAI blog.", "pt": "Do blog da CassiAI, em inglês.", "es": "Del blog de CassiAI, en inglés."}
@@ -404,32 +404,19 @@ def artigos() -> list[dict]:
     _ARTIGOS = []
     if os.environ.get("CASSI_SEM_ARTIGOS"):
         return _ARTIGOS
-    url, chave = os.environ.get("CASSI_SUPABASE_URL"), os.environ.get("CASSI_SUPABASE_KEY")
-    if not (url and chave):
-        # Sem as variáveis, lê a chave publicável do .env do site principal (só leitura).
-        env = Path(os.environ.get("CASSI_SITE_ENV", "/Users/cassianoalbuquerque/Antigravity Projects/01-CassiAI/cassi-ai-website/.env"))
-        valores = {}
-        if env.exists():
-            for linha in env.read_text(encoding="utf-8").splitlines():
-                if "=" in linha and not linha.lstrip().startswith("#"):
-                    k, _, v = linha.partition("=")
-                    valores[k.strip()] = v.strip().strip("'\"")
-        url, chave = valores.get("VITE_BLOG_SUPABASE_URL"), valores.get("VITE_BLOG_SUPABASE_PUBLISHABLE_KEY")
-    if not (url and chave):
-        print("aviso: sem chave do blog, a página sai sem a seção de artigos")
-        return _ARTIGOS
-    url = url.rstrip("/")
+    url = os.environ.get("CASSI_POSTS_URL", "https://www.cassiai.com/api/posts")
     agora = datetime.now(timezone.utc)
-    consulta = (f"{url}/rest/v1/posts?select=slug,title,excerpt,content,published_at&status=eq.published"
-                f"&published_at=lte.{agora.strftime('%Y-%m-%dT%H:%M:%SZ')}&order=published_at.desc&limit=1000")
     try:
         # curl porque o Python desta máquina não carrega a cadeia de certificados do sistema.
-        r = subprocess.run(["curl", "-sS", "--fail", "--max-time", "30", "-H", f"apikey: {chave}",
-                            "-H", f"authorization: Bearer {chave}", consulta], capture_output=True, text=True, check=True)
+        r = subprocess.run(["curl", "-sS", "--fail", "--max-time", "30", "-A", "CassiAI-site-builder/1.0",
+                            "-H", "accept: application/json", url], capture_output=True, text=True, check=True)
         posts = _json.loads(r.stdout)
     except Exception as erro:  # noqa: BLE001  rede fora não pode parar a geração
         print(f"aviso: artigos do blog indisponíveis ({erro}); a página sai sem a seção")
         return _ARTIGOS
+    # Mais recentes primeiro, conferido aqui para não depender só do endpoint.
+    posts = sorted((x for x in posts if x.get("published_at")),
+                   key=lambda x: datetime.fromisoformat(x["published_at"].replace("Z", "+00:00")), reverse=True)
     host = re.escape(SITE.replace("https://", ""))
     for x in posts:
         # A data é conferida de novo aqui, para a regra não depender só da consulta.
