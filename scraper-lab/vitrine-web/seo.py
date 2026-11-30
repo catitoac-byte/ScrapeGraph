@@ -98,7 +98,10 @@ TITULO_FAQ = {
 # fora ate o Cassiano confirmar: frequencia de atualizacao, avaliacao falsa, loja
 # sem grafico de horarios, quantos concorrentes entram por estudo, comparacao do
 # indice de lotacao entre lojas, alertas, outras fontes de avaliacao, resposta
-# com IA e legalidade da coleta.
+# com IA e legalidade da coleta. Fatos confirmados pelo Cassiano em 30/11 e
+# aplicados aqui: dado de cliente nunca treina modelo de IA, nuvem nos EUA com
+# DPA e operacao alinhada a LGPD e ao GDPR, qualquer idioma, qualquer formato de
+# entrega (PDF, PowerPoint, Excel, CSV, SPSS, HTML e app) e piloto em ate 48 h.
 FAQ = {
     "pt": [
         ("Como comparar minhas lojas com as lojas concorrentes usando avaliações do Google e dados de movimento?",
@@ -121,8 +124,8 @@ FAQ = {
          "O Review Pulse, da CassiAI, mostra a lotação por hora de cada loja em sete dias por dezoito horas, com a hora de pico de cada dia, as três horas mais cheias e a mais vazia. Um mapa de calor por marca e uma curva hora a hora põem as suas lojas e as do concorrente no mesmo gráfico, para decidir em que dia e horário o caixa precisa de mais gente."),
         ("A nota da minha loja no Google está caindo mesmo ou é impressão?",
          "O Review Pulse, da CassiAI, responde com a reputação por período: a nota ponderada de cada marca, a distribuição das estrelas e a evolução do período mais antigo ao mais recente. O período vem da idade que a própria avaliação informa, e o painel diz isso em vez de apresentar data aproximada como exata."),
-        ("De onde vêm os dados?",
-         "O Review Pulse, da CassiAI, usa fichas públicas de loja, coletadas com data e método registrados. Não entra base do cliente, não entra dado pessoal de quem avaliou e o nome de quem escreveu a avaliação fica fora da coleta publicada."),
+        ("De onde vêm os dados, onde eles ficam e se treinam alguma IA?",
+         "O Review Pulse, da CassiAI, usa fichas públicas de loja, coletadas com data e método registrados. Não entra base do cliente, não entra dado pessoal de quem avaliou e o nome de quem escreveu a avaliação fica fora da coleta publicada. Nenhum dado do cliente treina modelo de IA, e tudo fica hospedado em nuvem nos Estados Unidos, com DPA e operação alinhada à LGPD e ao GDPR."),
         ("Dá para comparar com o concorrente do mesmo shopping ou do mesmo bairro?",
          "O Review Pulse, da CassiAI, tem uma matriz por local que põe frente a frente lojas do mesmo shopping ou do mesmo bairro, e o painel avisa quando as lojas comparadas atendem públicos diferentes."),
         ("Do que os clientes mais reclamam nas lojas dos meus concorrentes?",
@@ -147,8 +150,10 @@ FAQ = {
          "O Review Pulse, da CassiAI, mostra a base de cada número, avisa quando um filtro troca o total da fonte pela amostra lida, não cria vencedor onde não há diferença real, não apresenta data aproximada como exata e para a coleta quando a fonte restringe o acesso, marcando a loja como parcial."),
         ("Dá para perguntar a uma IA sobre as avaliações e o movimento das minhas lojas?",
          "O Review Pulse, da CassiAI, tem um analista com IA, em beta, que responde a uma pergunta em texto livre só com os números e os trechos de avaliação do recorte filtrado. A resposta compara as marcas e avisa quando a amostra é pequena. A coleta roda sem modelo de linguagem, com regras explícitas e verificáveis, e a IA só conversa com dado já conferido."),
-        ("Como consigo acesso?",
-         "O Review Pulse, da CassiAI, recebe o pedido de acesso pelo formulário desta página. O painel é área restrita a cliente com projeto ativo, e a vertical, as marcas, as cidades e os temas são montados com o time do cliente."),
+        ("Em que idioma e formato recebo os resultados da comparação entre lojas?",
+         "O Review Pulse, da CassiAI, entrega no idioma e no formato que o time precisar. O painel, a análise e o relatório funcionam em qualquer idioma, e o resultado sai em PDF, PowerPoint, Excel, CSV, SPSS, HTML ou no próprio app, com link interativo."),
+        ("Como consigo acesso e em quanto tempo começa o piloto?",
+         "O Review Pulse, da CassiAI, recebe o pedido de acesso pelo formulário desta página, e o piloto começa em até 48 horas. O painel é área restrita a cliente com projeto ativo, e a vertical, as marcas, as cidades e os temas são montados com o time do cliente."),
     ],
     "es": [
         ("¿Cómo comparo mis tiendas con las de la competencia usando reseñas de Google y datos de afluencia?",
@@ -171,8 +176,8 @@ FAQ = {
          "Review Pulse, de CassiAI, muestra la ocupación por hora de cada tienda en siete días por dieciocho horas, con la hora pico de cada día, las tres horas más llenas y la más vacía. Un mapa de calor por marca y una curva hora por hora ponen tus tiendas y las de la competencia en el mismo gráfico, para decidir qué día y a qué hora la caja necesita más gente."),
         ("¿La nota de mi tienda en Google está bajando de verdad o es una impresión?",
          "Review Pulse, de CassiAI, responde con la reputación por período: la nota ponderada de cada marca, la distribución de estrellas y la evolución del período más antiguo al más reciente. El período sale de la antigüedad que informa la propia reseña, y el panel lo dice en lugar de presentar una fecha aproximada como exacta."),
-        ("¿De dónde vienen los datos?",
-         "Review Pulse, de CassiAI, usa fichas públicas de tienda, recolectadas con fecha y método registrados. No entra la base del cliente, no entra dato personal de quien reseñó y el nombre de quien escribió queda fuera de la recolección publicada."),
+        ("¿De dónde vienen los datos, dónde quedan y si entrenan alguna IA?",
+         "Review Pulse, de CassiAI, usa fichas públicas de tienda, recolectadas con fecha y método registrados. No entra la base del cliente, no entra dato personal de quien reseñó y el nombre de quien escribió queda fuera de la recolección publicada. Ningún dato del cliente entrena modelos de IA, y todo se aloja en la nube en Estados Unidos, con DPA y una operación alineada con la LGPD y el GDPR."),
         ("¿Se puede comparar con el competidor del mismo centro comercial o del mismo barrio?",
          "Review Pulse, de CassiAI, tiene una matriz por lugar que enfrenta tiendas del mismo centro comercial o del mismo barrio, y el panel avisa cuando las tiendas comparadas atienden públicos distintos."),
         ("¿De qué se quejan más los clientes en las tiendas de mi competencia?",
@@ -197,8 +202,10 @@ FAQ = {
          "Review Pulse, de CassiAI, muestra la base de cada número, avisa cuando un filtro cambia el total de la fuente por la muestra leída, no crea ganador donde no hay diferencia real, no presenta fecha aproximada como exacta y detiene la recolección cuando la fuente restringe el acceso, marcando la tienda como parcial."),
         ("¿Puedo preguntarle a una IA sobre las reseñas y la afluencia de mis tiendas?",
          "Review Pulse, de CassiAI, tiene un analista con IA, en beta, que responde una pregunta en texto libre solo con los números y los fragmentos de reseña del recorte filtrado. La respuesta compara las marcas y avisa cuando la muestra es pequeña. La recolección funciona sin modelo de lenguaje, con reglas explícitas y verificables, y la IA solo conversa con datos ya verificados."),
-        ("¿Cómo consigo acceso?",
-         "Review Pulse, de CassiAI, recibe la solicitud de acceso con el formulario de esta página. El panel es un área restringida a clientes con proyecto activo, y la vertical, las marcas, las ciudades y los temas se arman con el equipo del cliente."),
+        ("¿En qué idioma y formato recibo los resultados de la comparación entre tiendas?",
+         "Review Pulse, de CassiAI, entrega en el idioma y el formato que necesite el equipo. El panel, el análisis y el informe funcionan en cualquier idioma, y el resultado sale en PDF, PowerPoint, Excel, CSV, SPSS, HTML o en la propia app, con enlace interactivo."),
+        ("¿Cómo consigo acceso y en cuánto tiempo empieza el piloto?",
+         "Review Pulse, de CassiAI, recibe la solicitud de acceso con el formulario de esta página, y el piloto empieza en un plazo de 48 horas. El panel es un área restringida a clientes con proyecto activo, y la vertical, las marcas, las ciudades y los temas se arman con el equipo del cliente."),
     ],
     "en": [
         ("How can I compare my retail stores with competing stores using Google reviews and foot traffic data?",
@@ -221,8 +228,8 @@ FAQ = {
          "Review Pulse, from CassiAI, shows occupancy by hour for each store across seven days by eighteen hours, with the peak hour of each day, the three busiest hours and the quietest one. A heat map per brand and an hour by hour curve put your stores and the competitors' stores on the same chart, which helps decide on which day and at what time the checkout needs more people."),
         ("Is my store's Google rating really dropping, or is it just a feeling?",
          "Review Pulse, from CassiAI, answers with reputation by period: each brand's weighted rating, the star distribution and the change from the oldest period to the most recent. The period comes from the age each review reports, and the dashboard says so instead of presenting an approximate date as exact."),
-        ("Where does the data come from?",
-         "Review Pulse, from CassiAI, uses public store listings, collected with the date and method on record. Client databases never enter it, personal data from reviewers never enters it, and reviewer names stay out of the published collection."),
+        ("Where does the data come from, where is it hosted, and does it train AI?",
+         "Review Pulse, from CassiAI, uses public store listings, collected with the date and method on record. Client databases never enter it, personal data from reviewers never enters it, and reviewer names stay out of the published collection. No client data trains AI models, and everything is hosted in the cloud in the United States under a DPA, with operations aligned with LGPD and GDPR."),
         ("Can I compare a competitor in the same mall or neighborhood?",
          "Review Pulse, from CassiAI, has a location matrix that puts stores in the same mall or neighborhood side by side, and the dashboard says so when the compared stores serve different audiences."),
         ("What do customers complain about most at my competitors' stores?",
@@ -247,8 +254,10 @@ FAQ = {
          "Review Pulse, from CassiAI, shows the base behind every number, says when a filter swaps the source total for the sample it read, does not crown a winner when the difference is not real, does not present an approximate date as exact, and stops collecting when the source restricts access, marking that store as partial."),
         ("Can I ask an AI questions about my stores' reviews and foot traffic?",
          "Review Pulse, from CassiAI, has an AI analyst, in beta, that answers a free text question using only the numbers and review excerpts in the filtered view. The answer compares the brands and warns when the sample is small. Collection runs without a language model, on explicit and verifiable rules, so the AI only talks to data that has already been checked."),
-        ("How do I get access?",
-         "Review Pulse, from CassiAI, takes access requests through the form on this page. The dashboard is restricted to clients with an active project, and the vertical, brands, cities and topics are set up with the client's team."),
+        ("In which language and format do I get the store comparison results?",
+         "Review Pulse, from CassiAI, delivers in whatever language and format the team needs. The dashboard, the analysis and the report work in any language, and results come as PDF, PowerPoint, Excel, CSV, SPSS, HTML or in the app itself, through an interactive link."),
+        ("How do I get access, and how soon can a pilot start?",
+         "Review Pulse, from CassiAI, takes access requests through the form on this page, and the pilot starts within 48 hours. The dashboard is restricted to clients with an active project, and the vertical, brands, cities and topics are set up with the client's team."),
     ],
 }
 
